@@ -1,0 +1,35 @@
+name: Refresh MangaFlow Gold Data
+
+on:
+  schedule:
+    # Run automatically every Monday at 00:00 UTC
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch Jikan API & rebuild Gold metrics
+        run: python scripts/refresh_data.py
+
+      - name: Commit & push updated dashboard data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/mangaflow_gold.json index.html
+          git diff --staged --quiet || (git commit -m "chore(data): auto-refresh MangaFlow Gold analytics" && git push)
