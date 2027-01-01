@@ -3910,107 +3910,75 @@
     function applyStaticTranslations(lang) {
       document.documentElement.lang = lang === 'vi' ? 'vi' : 'en-GB';
       document.title = lang === 'vi'
-        ? 'MangaFlow – Phân tích Thị trường Manga & Bản quyền'
-        : 'MangaFlow – Interactive Manga Market & Licensing Analytics';
+        ? 'MangaFlow – Phân tích Thị trường & Bản quyền Manga'
+        : 'MangaFlow – Manga Market & Licensing Analytics';
 
       // Global chrome
       setElText(document.querySelector('.skip-link'), 'Chuyển đến nội dung chính', lang);
       setElText(document.querySelector('.band-logo-wrap .logotype-title'), 'Thị trường & Bản quyền', lang);
       setElText(document.querySelector('.pager-label'), 'Mục', lang);
-      setElText(document.getElementById('themePanelBtnLabel'), 'Bảng giao diện', lang);
-      setAttrLang(document.getElementById('langSwitcher'), 'aria-label', 'Chuyển đổi ngôn ngữ', lang);
-      setAttrLang(document.querySelector('.pager-nav'), 'aria-label', 'Điều hướng các mục', lang);
+      setElText(document.getElementById('themePanelBtnLabel'), 'Giao diện', lang);
+      setAttrLang(document.getElementById('langSwitcher'), 'aria-label', 'Chuyển ngôn ngữ', lang);
+      setAttrLang(document.querySelector('.pager-nav'), 'aria-label', 'Điều hướng trang', lang);
 
-      // Section 01
+      // Section 01 — Overview
       setElText(document.querySelector('#s01 .logotype-title'), 'Thị trường & Bản quyền', lang);
-      setElText(document.querySelector('#s01 .logotype-year'), 'Phân tích', lang);
-      setElText(document.querySelector('#s01 .kicker'), '01 — Tổng quan điều hành', lang);
-      setLines('h01', ['Chuẩn đo thị trường', 'manga & tín hiệu', 'cấp phép bản quyền.'], lang);
+      setElText(document.querySelector('#s01 .logotype-year'), 'Báo cáo', lang);
+      setElText(document.querySelector('#s01 .kicker'), '01 — Tổng quan thị trường', lang);
+      setLines('h01', ['Toàn cảnh thị trường', 'manga & cơ hội', 'mua bản quyền.'], lang);
       setElText(document.querySelector('#s01 .lede'),
-        'MangaFlow chuyển hóa dữ liệu danh mục trực tiếp từ Jikan API v4 qua kho dữ liệu Bronze, Silver và Gold thành thông tin bản quyền chuyên sâu. Khám phá điểm trọng số Bayesian, chênh lệch giữa độ trung thành người hâm mộ và mức tương tác độc giả, ma trận cung–cầu theo thể loại và các tác phẩm tiềm năng được cập nhật mỗi Thứ Hai lúc 00:00 UTC.',
+        lang === 'vi'
+          ? 'Báo cáo phân tích thị trường manga nhằm xác định phân khúc tiềm năng và danh sách đầu truyện đáng đầu tư bản quyền. Dữ liệu được tự động cập nhật hàng tuần từ Jikan API.'
+          : 'Market intelligence for digital manga licensing — identifying under-supplied genres, optimal series lengths, and high-ROI hidden gems. Auto-refreshed weekly from Jikan API.',
         lang);
-      setElText(document.querySelector('#s01 .hero-right .h3-sub'), 'Ma trận đơn vị danh mục, mỗi ô vuông đại diện một đầu truyện', lang);
-      setAttrLang(document.querySelector('#s01 .seg-group'), 'aria-label', 'Nhóm các đầu truyện manga theo', lang);
-      const mMap = { all: 'Tất cả', region: 'Nhân khẩu học', assetSize: 'Số chương', role: 'Trạng thái' };
+      setElText(document.querySelector('#s01 .hero-right .h3-sub'), 'Phân bổ danh mục (mỗi ô đại diện một đầu truyện)', lang);
+      const mMap = { all: 'Tất cả', region: 'Đối tượng đọc', assetSize: 'Độ dài chương', role: 'Trạng thái' };
       document.querySelectorAll('[data-matrix-mode]').forEach(btn => {
         setElText(btn, mMap[btn.getAttribute('data-matrix-mode')] || btn.textContent, lang);
       });
-      setAttrLang(document.querySelector('#s01 .hero-kpi-strip'), 'aria-label', 'Chỉ số KPI chuẩn tầng Gold', lang);
-      setElText(document.querySelector('#s01 .scroll-cue'), 'Cuộn trang hoặc nhấn J / K để khám phá đủ 10 trang phân tích tầng Gold ↓', lang);
+      setElText(document.querySelector('#s01 .scroll-cue'), 'Cuộn trang hoặc nhấn J / K để xem 5 phần phân tích ↓', lang);
 
-      // Section 02
+      // Section 02 — Audience Segments
       const s02Subs = document.querySelectorAll('#s02 .h3-sub');
-      setElText(s02Subs[0], 'Tỷ trọng danh mục theo nhóm nhân khẩu học (thanh chồng 100%)', lang);
-      setElText(s02Subs[1], 'Bảng chuẩn so sánh nhân khẩu học (hỗ trợ sắp xếp)', lang);
-      setElText(document.querySelector('#s02 .kicker'), '02 — Thị trường nhân khẩu học', lang);
-      setLines('h02', ['Độ phủ độc giả', 'và chiều sâu điểm số', 'theo nhân khẩu học.'], lang);
+      if (s02Subs[0]) setElText(s02Subs[0], 'Tỷ trọng đầu truyện theo nhóm độc giả', lang);
+      if (s02Subs[1]) setElText(s02Subs[1], 'Hiệu quả theo từng nhóm độc giả', lang);
+      setElText(document.querySelector('#s02 .kicker'), '02 — Phân khúc độc giả', lang);
+      setLines('h02', ['Quy mô độc giả', 'và chất lượng theo', 'từng phân khúc.'], lang);
       const s02P = document.querySelectorAll('#s02 .body-cols p');
-      setElHtml(s02P[0], 'Trang này kết hợp biểu đồ tỷ trọng từ Gold mart <code>demographic_market</code> với bảng tổng hợp có thể sắp xếp. Khi di chuột hoặc trỏ vào từng dòng, các ô tương ứng trong ma trận đơn vị ở Mục 01 (khi nhóm theo Nhân khẩu học) sẽ sáng nổi bật.', lang);
-      setElHtml(s02P[1], 'Nhóm Chưa phân loại chiếm tỷ trọng nguồn cung lớn nhất (42,7 %, n = 32) với điểm trung bình 6,89; trong khi Shoujo (26,7 %, n = 20, điểm TB 7,30) dẫn đầu tổng độ phủ cộng đồng với 129.892 thành viên theo dõi.', lang);
-      setElHtml(s02P[2], 'Mật độ độc giả bình quân trên mỗi đầu truyện tập trung mạnh ở Shounen (9.138 thành viên/truyện, điểm TB 7,32, độ trung thành 1,94 %) và Seinen (8.155 thành viên/truyện, điểm TB 7,10), cho thấy số lượng đầu truyện không đồng nghĩa với độ sâu nhu cầu.', lang);
-      setElHtml(s02P[3], 'Josei chỉ chiếm 5 % tổng danh mục (n = 4) nhưng đạt điểm chất lượng trung bình cao nhất ở mức 7,35 cùng 41,88 % tỷ lệ tương tác độc giả—đánh dấu một phân khúc bản quyền đang thiếu nguồn cung.', lang);
+      if (s02P[0]) setElHtml(s02P[0], lang === 'vi'
+        ? '<strong>Shounen</strong> và <strong>Seinen</strong> dẫn đầu về lượng độc giả trung bình mỗi truyện (8.100–9.100 người), trong khi <strong>Shoujo</strong> sở hữu tổng cộng đồng lớn nhất.'
+        : '<strong>Shounen</strong> and <strong>Seinen</strong> lead in per-title reader demand (8.1k–9.1k avg readers), while <strong>Shoujo</strong> commands the largest total audience reach.', lang);
+      if (s02P[1]) setElHtml(s02P[1], lang === 'vi'
+        ? '<strong>Josei</strong> chỉ chiếm 5% nguồn cung nhưng đạt điểm chất lượng cao nhất (7,35★) — tín hiệu rõ ràng của một thị trường ngách đang thiếu nội dung tốt.'
+        : '<strong>Josei</strong> represents only 5% of catalog supply yet achieves the highest average quality score (7.35★) — a clear signal of an under-served niche.', lang);
+      if (s02P[2]) s02P[2].style.display = 'none';
+      if (s02P[3]) s02P[3].style.display = 'none';
 
-      // Section 03
-      setElText(document.querySelector('#s03 .kicker'), '03 — Trung thành & Tương tác', lang);
-      setLines('h03', ['Chỉ số trung thành', 'người hâm mộ so với', 'tỷ lệ tương tác đọc.'], lang);
-      const s03P = document.querySelectorAll('#s03 .body-cols p');
-      setElHtml, còn chấm đặc neo <strong>Tỷ lệ Tương tác Độc giả</strong>.', lang);
-      setElHtml(s03P[1], '<strong>Award Winning</strong> (2,02 % trung thành / chỉ số 20,2) và <strong>Horror</strong> (1,51 % trung thành / chỉ số 15,1) đạt mức chuyển đổi fan cứng cao nhất dù tỷ lệ chấm điểm gọn hơn (31,3 %–33,0 %).', lang);
-      setElHtml(s03P[2], 'Ngược lại, <strong>Romance</strong> dẫn đầu tỷ lệ tương tác chấm điểm ở mức 44,1 % nhưng độ trung thành chỉ đạt 1,09 %—tạo ra khoảng cách rộng nhất (+33,2 điểm) giữa độc giả phổ thông và người sưu tầm trung thành.', lang);
-      setElHtml(s03P[3], 'Dùng bộ nút sắp xếp để đổi thứ tự 8 thể loại theo tỷ lệ tương tác, độ chênh lệch hoặc chỉ số trung thành—cập nhật đồng thời cả biểu đồ SVG lẫn bảng dữ liệu hỗ trợ đọc màn hình.', lang);
-      setElText(document.querySelector('#s03 .page-right .h3-sub'), 'Top 8 thể loại: độ trung thành (×10) so với tỷ lệ tương tác (%)', lang);
-      setAttrLang(document.querySelector('#s03 .seg-group'), 'aria-label', 'Sắp xếp các thể loại dẫn đầu theo', lang);
-      const dMap = { y2026: 'Theo tương tác', delta: 'Theo chênh lệch', y2024: 'Theo trung thành' };
-      document.querySelectorAll('[data-dumb-sort]').forEach(btn => {
-        setElText(btn, dMap[btn.getAttribute('data-dumb-sort')] || btn.textContent, lang);
+      // Section 03 (id=s06) — Chapter Length ROI
+      setElText(document.querySelector('#s06 .kicker'), '03 — Hiệu quả theo độ dài', lang);
+      setLines('h06', ['Độ dài số chương', 'ảnh hưởng thế nào', 'đến hiệu quả đầu tư.'], lang);
+      setElHtml(document.querySelector('#s06 .body-single'), lang === 'vi'
+        ? 'So sánh quy mô độc giả và độ trung thành giữa các nhóm độ dài chương để cân bằng giữa <strong>chi phí dịch thuật</strong> và <strong>sức hút lâu dài</strong>.'
+        : 'Comparing reader reach and fan loyalty across chapter-length tiers to balance <strong>localization cost</strong> against <strong>long-term retention</strong>.', lang);
+      const stepTabsVi = ['<50 Ngắn', '50–150 Tối ưu', '300+ Dài kỳ'];
+      document.querySelectorAll('[data-step-tab]').forEach((btn, i) => {
+        if (stepTabsVi[i]) setElText(btn, stepTabsVi[i], lang);
       });
-
-      // Section 04
-      setElText(document.querySelector('#s04 .kicker'), '04 — Phân tầng chất lượng', lang);
-      setLines('h04', ['Phân bổ chất lượng', 'điểm số theo từng', 'nhóm nhân khẩu học.'], lang);
-      const s04P = document.querySelectorAll('#s04 .body-cols p');
-      setElHtml(s04P[0], 'Đánh giá danh mục bản quyền chỉ qua điểm trung bình dễ che khuất độ phân tán chất lượng. Bộ lọc nhân khẩu học tách các đầu truyện có điểm thành ba nhóm hành động: Đánh giá cao (7.50+), Ổn định (7.00–7.49) và Dưới 7.00.', lang);
-      setElHtml(s04P[1], 'Shounen sở hữu tỷ lệ tác phẩm xuất sắc 7.50+ cao nhất (36 %), tiếp theo là Shoujo (30 %), Seinen (25 %) và Josei (25 %), trong khi nhóm Chưa phân loại nghiêng mạnh về dưới 7.00 (63 %).', lang);
-      setElHtml) × R + (500 / (v + 500)) × C</code>—kéo các truyện ít phiếu về gần mức trung bình toàn danh mục <code>C</code>.', lang);
-      setElHtml(s04P[3], 'Dùng phím mũi tên Trái/Phải trên các cột đứng hoặc chọn bất kỳ nhóm nhân khẩu học nào để so sánh trực tiếp độ phân tán chất lượng.', lang);
-      setAttrLang(document.querySelector('#s04 .seg-group'), 'aria-label', 'Lọc phân bổ tầng điểm số theo nhân khẩu học', lang);
-      document.querySelectorAll('[data-limit-region]').forEach(btn => {
-        const reg = btn.getAttribute('data-limit-region');
-        setElText(btn, trTerm(reg), lang);
-      });
-
-      // Section 05
-      setElText(document.querySelector('#s05 .kicker'), '05 — Đường ống & Mô hình Bayesian', lang);
-      setLines;
-      const s05P = document.querySelectorAll('#s05 .body-cols p');
-      setElHtml</code>: tại 100 lượt chấm, điểm gốc chỉ mang 17 % trọng số trong khi trung bình nền <code>C</code> giữ 83 %. Tại 500 lượt chấm, hai phía cân bằng 50 % và đạt 95 % ở mốc 10.000 lượt chấm.', lang);
-      setElHtml(s05P[1], 'Ngay dưới đường cong tin cậy, trục tương tác 7 giai đoạn ghi lại kiến trúc lakehouse cục bộ và quy trình tự động cập nhật hằng tuần trên GitHub Actions của MangaFlow.', lang);
-      setElHtml(s05P[2], 'Chọn bất kỳ nút giai đoạn nào—từ thu thập Jikan API v4 qua Kafka, MinIO S3 Parquet, Airflow, PostgreSQL JSONB, dbt-postgres (8 mô hình, 15/15 kiểm thử đạt) đến tự động làm mới 00:00 UTC Thứ Hai—để xem chi tiết hợp đồng dữ liệu bên dưới.', lang);
-      setElHtml(s05P[3], 'Các phím mũi tên giúp duyệt mượt từng mắt xích kiến trúc; trên màn hình di động, trục giai đoạn tự chuyển thành danh sách chạm một cột.', lang);
-      setElText(document.querySelector('#s05 .page-right .h3-sub'), 'Trọng số điểm gốc Bayesian v / (v + 500) & 7 giai đoạn dữ liệu backend', lang);
-
-      // Section 06
-      setElText(document.querySelector('#s06 .kicker'), '06 — Động lực nội dung (ROI)', lang);
-      setLines('h06', ['Trạng thái và độ dài', 'số chương thúc đẩy', 'hiệu quả độc giả.'], lang);
-      setElHtml(document.querySelector('#s06 .body-single'), 'Xây dựng từ Gold mart <code>content_drivers</code>, biểu đồ kể chuyện cuộn trang này phân rã tổng thành viên cộng đồng (nghìn người) qua năm nhóm số chương—<code>&lt;50</code>, <code>50-150</code>, <code>150-300</code>, <code>300+</code> và <code>Chưa rõ</code>—theo từng nhóm nhân khẩu học.', lang);
-      setAttrLang(document.querySelector('#s06 .scrolly-mobile-tabs .seg-group'), 'aria-label', 'Các bước phân tích hiệu quả nội dung', lang);
-      const stepTabsVi = ['<50 Tập ngắn', '50–150 Trung bình', '300+ Dài kỳ & Tất cả'];
-      document.querySelectorAll('[data-step-tab]').forEach((btn, i) => setElText(btn, stepTabsVi[i], lang));
       const stepCardsVi = [
         {
-          k: 'Bước 01 · Quy mô truyện ngắn',
-          t: '<50 chương: Shoujo & độ rộng danh mục',
-          b: 'Các bộ hoàn thành ngắn (<50 chương) chiếm 58 đầu truyện (77 % danh mục) với 209,4 nghìn thành viên, dẫn đầu bởi Shoujo (116,0 nghìn). Nhóm này có tỷ lệ tương tác cao nhất (42,96 %) và ngân sách dịch thuật dễ kiểm soát, dù quy mô trung bình mỗi tựa còn khiêm tốn (3.602 thành viên, độ trung thành 0,69 %).'
+          k: 'Bước 01 · Truyện ngắn (<50 chương)',
+          t: 'Chi phí dịch thấp, dễ mở rộng danh mục',
+          b: 'Chiếm 77% nguồn cung nhưng lượng độc giả bình quân mỗi truyện còn khiêm tốn (~3.600 người), phù hợp để lấp đầy kho nội dung với rủi ro thấp.'
         },
         {
-          k: 'Bước 02 · Điểm ngọt bản quyền',
-          t: '50–150 chương: Hiệu quả ROI Shounen & Seinen',
-          b: 'Các bộ hoàn thành độ dài trung bình (50–150 chương, n = 10) tạo ra 107,0 nghìn thành viên—tăng vọt lên 10.701 thành viên/truyện, điểm TB 7,53 (trọng số 7,49) và độ trung thành 1,71 %. Shounen (52,5 nghìn) cùng Seinen (33,2 nghìn) chiếm 80 % nhu cầu ở phân khúc mua bản quyền tối ưu này.'
+          k: 'Bước 02 · Điểm ngọt đầu tư (50–150 chương)',
+          t: 'Tối ưu nhất giữa chi phí và độ giữ chân',
+          b: 'Đạt lượng độc giả gấp 3 lần (~10.700 người/truyện) và tỷ lệ fan trung thành gấp 2,5 lần nhóm truyện ngắn, chủ yếu tập trung ở Shounen và Seinen.'
         },
         {
-          k: 'Bước 03 · Toàn bộ chuỗi & trường thiên chủ lực',
-          t: '300+ chương: Đỉnh cao trung thành & độ phủ',
-          b: 'Khôi phục đủ 4 nhóm nhân khẩu học cho thấy các bộ trường thiên hoàn thành 300+ chương (n = 2) đạt hiệu suất đơn vị cao nhất ở mọi chỉ số: 18.014 thành viên/truyện, điểm TB 7,82 (trọng số 7,72) và độ trung thành 3,19 %—gấp gần 4,6 lần nhóm truyện ngắn.'
+          k: 'Bước 03 · Trường thiên (300+ chương)',
+          t: 'Độ trung thành cao nhất nhưng vốn đầu tư lớn',
+          b: 'Tạo lượng fan cứng vượt trội (3,19% loyalty), phù hợp làm đầu truyện chủ lực giữ chân người dùng dài hạn.'
         }
       ];
       document.querySelectorAll('#scrollySteps .scrolly-step').forEach((card, i) => {
@@ -4020,104 +3988,60 @@
         setElText(card.querySelector('.scrolly-step-title'), spec.t, lang);
         setElText(card.querySelector('.scrolly-step-body'), spec.b, lang);
       });
-      setAttrLang(document.getElementById('volumeLegend'), 'aria-label', 'Bật/tắt chuỗi nhân khẩu học', lang);
-      const volGroup = document.querySelector('#s06 .page-right .controls-row .seg-group:last-child');
-      setAttrLang(volGroup, 'aria-label', 'Chế độ hiển thị cột', lang);
-      const vMap = { abs: 'Thành viên (k)', share: 'Tỷ trọng nhóm' };
+      const vMap = { abs: 'Độc giả (nghìn)', share: 'Tỷ trọng (%)' };
       document.querySelectorAll('[data-vol-mode]').forEach(btn => {
         setElText(btn, vMap[btn.getAttribute('data-vol-mode')] || btn.textContent, lang);
       });
 
-      // Section 07
-      setElText(document.querySelector('#s07 .kicker'), '07 — Ma trận Thể loại × Nhân khẩu học', lang);
-      setLines('h07', ['Bản đồ độ phủ', 'thể loại trên các', 'nhóm độc giả mục tiêu.'], lang);
-      const s07P = document.querySelectorAll('#s07 .body-cols p');
-      setElText(s07P[0], 'Ma trận 10×5 đo tỷ lệ phần trăm đầu truyện trong từng nhóm nhân khẩu học mang 10 thể loại có nhu cầu cao nhất. Sắp xếp bất kỳ cột nào để tách rõ trụ cột từng phân khúc—như Action trong Seinen (75 %), Romance trong Josei (75 %) và Shoujo (55 %), hay Sci-Fi trong Shounen (45 %).', lang);
-      setElText(s07P[1], 'Kéo thanh ngưỡng để làm nổi bật các cặp thể loại–độc giả chủ đạo và phát hiện khoảng trống thị trường (các ô 0 %) như Adventure ở Seinen hay Mystery ở Shounen. Mọi ô đều hỗ trợ điều hướng bàn phím và trục chiếu chéo.', lang);
-      const hmLabelSpan = document.querySelector('#s07 label[for="hmThreshold"] > span');
-      if (hmLabelSpan) {
-        const curVal = document.getElementById('hmThresholdVal')?.textContent || '0';
-        hmLabelSpan.innerHTML = lang === 'vi'
-          ? `Làm nổi bật ô đạt từ <strong id="hmThresholdVal" class="num">${curVal}</strong> % trở lên`
-          : `Highlight cells at least <strong id="hmThresholdVal" class="num">${curVal}</strong> %`;
-      }
-      setAttrLang(document.querySelector('#s07 .hm-ramp'), 'aria-label', 'Thang màu độ phủ thể loại', lang);
-      setElText(document.querySelector('#s07 .hm-ramp .micro-upper'), 'Độ phủ', lang);
-
-      // Section 08
-      const s08Subs = document.querySelectorAll('#s08 .page-left .h3-sub');
-      setElText(s08Subs[0], 'Mức độ sẵn sàng Điểm Cơ hội trên 100 đầu truyện', lang);
-      setElText(s08Subs[1], 'Phân bổ dải điểm số theo nhân khẩu học (phân kỳ)', lang);
-      setAttrLang(document.querySelector('#s08 [data-waffle-seg]')?.parentElement, 'aria-label', 'Lọc biểu đồ lưới theo độ dài chương', lang);
-      const wMap = { 'All Catalog': 'Toàn danh mục', '<50': '<50 ch.', '50-150': '50–150 ch.', '150+': '150+ ch.' };
-      document.querySelectorAll('[data-waffle-seg]').forEach(btn => {
-        setElText(btn, wMap[btn.getAttribute('data-waffle-seg')] || btn.textContent, lang);
-      });
-      setElText(document.querySelector('#s08 .waffle-stat-box .fig-text'), 'trên 100 đầu truyện có điểm đạt ngưỡng 40+ trên thang Điểm Cơ hội', lang);
-      setAttrLang(document.querySelector('#s08 [data-likert-sort]')?.parentElement, 'aria-label', 'Sắp xếp dải điểm theo nhân khẩu học', lang);
-      const lMap = { original: 'Theo nhóm độc giả', agree: 'Xếp theo tỷ lệ 7.25+' };
-      document.querySelectorAll('[data-likert-sort]').forEach(btn => {
-        setElText(btn, lMap[btn.getAttribute('data-likert-sort')] || btn.textContent, lang);
-      });
-      setElText(document.querySelector('#s08 .kicker'), '08 — Cơ hội & Độ sâu danh mục', lang);
-      setLines('h08', ['Độ sẵn sàng điểm', 'cơ hội và hồ sơ', 'phân tầng đánh giá.'], lang);
-      const s08P = document.querySelectorAll('#s08 .body-cols p');
-      setElHtml(s08P[0], 'Lưới waffle 10×10 trực quan hóa phân bổ <strong>Điểm Cơ hội (0–100)</strong> theo nhóm số chương—gồm ô tô đặc (40+ Cơ hội cao), ô gạch chéo (33–39,9 Trung bình) và ô viền mảnh (&lt;33 Cơ bản).', lang);
-      setElHtml(s08P[1], 'Các bộ độ dài trung bình 50–150 chương có mật độ ứng viên 40+ cao nhất (30 trên 100), khẳng định nhóm hoàn thành tầm trung cân bằng tối ưu giữa chi phí bản quyền và dư địa tăng trưởng.', lang);
-      setElHtml(s08P[2], 'Phía dưới, biểu đồ phân kỳ căn giữa từng nhóm nhân khẩu học quanh dải trung vị 7.00–7.24. Josei (75 % đạt 7.25+) và Shounen (54 % đạt 7.25+) nghiêng mạnh sang phải, còn nhóm Chưa phân loại tập trung dưới 7.00 (63 %).', lang);
-      setElHtml(s08P[3], 'Mỗi Điểm Cơ hội kết hợp chính xác ba trọng số tầng Gold—độ tin cậy chất lượng, mức độ fan trung thành và dư địa chưa được khai thác—được tóm tắt ngay dưới đây.', lang);
-      setAttrLang(document.querySelector('#s08 .evidence-summary-strip'), 'aria-label', 'Trọng số công thức Điểm Cơ hội', lang);
-      const stripCaps = document.querySelectorAll('#s08 .evidence-summary-strip .fig-text');
-      setElText', lang);
-      setElText', lang);
-      setElText)', lang);
-
-      // Section 09
-      setElText(document.querySelector('#s09 .kicker'), '09 — Bản đồ Cơ hội Bản quyền', lang);
-      setLines('h09', ['Top 30 ứng viên', 'bản quyền xếp hạng', 'theo điểm cơ hội.'], lang);
+      // Section 04 (id=s09) — Top Licensing Candidates
+      setElText(document.querySelector('#s09 .kicker'), '04 — Ứng viên bản quyền', lang);
+      setLines('h09', ['Top 30 bộ truyện', 'tiềm năng nhất để', 'đàm phán bản quyền.'], lang);
       const s09P = document.querySelectorAll('#s09 .body-cols p');
-      const curSlope = document.querySelector('[data-slope]')?.textContent || '+0.42 pts';
       if (s09P[0]) {
         s09P[0].innerHTML = lang === 'vi'
-          ? `Khám phá Top 30 tựa truyện từ <code>licensing_candidates</code> đối chiếu <strong>Điểm Trọng số Bayesian</strong> (<code>weighted_score = bps / 20</code>) trên trục tung với <strong>Điểm Cơ hội</strong> (0–100) trên trục hoành. Trong nhóm đang hiển thị, mỗi +10 điểm Cơ hội tương ứng <strong data-slope>${curSlope}</strong> điểm trọng số.`
-          : `Explore the top 30 entries from <code>licensing_candidates</code> plotting <strong>Bayesian Weighted Score</strong> (<code>weighted_score = bps / 20</code>) on the vertical axis against <strong>Opportunity Score</strong> (0–100) horizontally. Across active candidates, every +10 Opportunity points corresponds to <strong data-slope>${curSlope}</strong> in weighted score.`;
+          ? 'Biểu đồ đối chiếu <strong>Chất lượng đánh giá</strong> (trục tung) và <strong>Điểm Cơ hội</strong> (trục hoành) nhằm tìm ra những "viên ngọc ẩn" có chất lượng cao nhưng chưa quá đại trà.'
+          : 'Plotting <strong>Quality Score</strong> against <strong>Opportunity Score</strong> to surface under-marketed "Hidden Gems" with strong reader retention and lower licensing competition.';
       }
-      setElText(s09P[1], 'Hình dạng điểm đánh dấu riêng biệt phân tách 5 thể loại chính—Award Winning, Horror, Supernatural, Romance và Adventure—mà không chỉ dựa vào màu sắc.', lang);
-      setElHtml(s09P[2], 'Bật/tắt thể loại hoặc kéo thanh Điểm Cơ hội tối thiểu để lọc riêng các Ngọc Ẩn thuyết phục nhất (như <em>Kidou Senshi Gundam: The Origin</em> đạt 52,8 và <em>School Rumble</em> đạt 47,8) trong khi hệ số góc OLS và R² tính lại tức thì.', lang);
-      setElText;
+      if (s09P[1]) {
+        s09P[1].innerHTML = lang === 'vi'
+          ? 'Các ứng viên nổi bật như <em>Kidou Senshi Gundam: The Origin</em>, <em>School Rumble</em> và <em>Ghost Hunt</em> đều đạt trên 8,0★ cùng tỷ lệ fan trung thành cao gấp 3–5 lần trung bình.'
+          : 'Standout picks such as <em>Kidou Senshi Gundam: The Origin</em>, <em>School Rumble</em>, and <em>Ghost Hunt</em> score above 8.0★ with 3–5× market-average fan loyalty.';
+      }
+      if (s09P[2]) s09P[2].style.display = 'none';
+      if (s09P[3]) s09P[3].style.display = 'none';
       const s09Micros = document.querySelectorAll('#s09 .page-left .micro-upper');
-      setElText(s09Micros[0], 'Hệ số góc OLS', lang);
-      setElText(s09Micros[1], 'Độ phù hợp', lang);
-      setElText(document.querySelector('#s09 .page-right .h3-sub'), 'Điểm trọng số Bayesian (y) so với điểm cơ hội (x), Top 30 ứng viên', lang);
-      setAttrLang(document.getElementById('scatterSectors'), 'aria-label', 'Bật/tắt nhóm thể loại', lang);
+      if (s09Micros[0]) setElText(s09Micros[0], 'Xu hướng', lang);
+      if (s09Micros[1]) setElText(s09Micros[1], 'Độ tương quan', lang);
+      setElText(document.querySelector('#s09 .page-right .h3-sub'), 'Chất lượng (y) so với Điểm Cơ hội (x) — Top 30 ứng viên', lang);
       const scMinSpan = document.querySelector('#s09 label[for="scatterMinScore"] > span');
       if (scMinSpan) {
         const curMin = document.getElementById('scatterMinVal')?.textContent || '0';
         scMinSpan.innerHTML = lang === 'vi'
-          ? `Cơ hội tối thiểu <strong id="scatterMinVal" class="num">${curMin}</strong>`
+          ? `Điểm cơ hội tối thiểu <strong id="scatterMinVal" class="num">${curMin}</strong>`
           : `Min opportunity <strong id="scatterMinVal" class="num">${curMin}</strong>`;
       }
-      setElText(document.querySelector('#s09 label[for="scatterTrendToggle"] > span'), 'Hiện đường xu hướng OLS', lang);
-      setAttrLang(document.getElementById('candidatesStrip'), 'aria-label', 'Ứng viên bản quyền xếp hạng hàng đầu', lang);
-      setElText(document.querySelector('#candidatesStrip .h3-sub'), 'Ứng viên Bản quyền Xếp hạng Hàng đầu', lang);
+      setElText(document.querySelector('#s09 label[for="scatterTrendToggle"] > span'), 'Hiện đường xu hướng', lang);
+      setElText(document.querySelector('#candidatesStrip .h3-sub'), 'Danh sách ưu tiên đàm phán', lang);
 
-      // Section 10
-      setElText(document.querySelector('#s10 .page-left .h3-sub'), 'Phân bổ thể loại theo bốn góc phần tư Cung – Cầu…', lang);
-      setElText(document.querySelector('#s10 .kicker'), '10 — Chỉ mục Thể loại & Xuất CSV', lang);
-      setLines('h10', ['Cung so với cầu', 'trên toàn bộ', '16 thể loại manga.'], lang);
+      // Section 05 (id=s10) — Genre Supply vs Demand
+      setElText(document.querySelector('#s10 .page-left .h3-sub'), 'Phân bổ 16 thể loại theo nhóm Cung – Cầu', lang);
+      setElText(document.querySelector('#s10 .kicker'), '05 — Cung & Cầu theo thể loại', lang);
+      setLines('h10', ['Cơ hội đầu tư', 'trên toàn bộ', '16 thể loại manga.'], lang);
       const s10P = document.querySelectorAll('#s10 .body-cols p');
-      setElHtml(s10P[0], 'Trang cuối phân loại từng thể loại trong <code>genre_market</code> vào bốn góc phần tư Cung–Cầu theo trung vị thành viên bình quân và trung vị số đầu truyện: <strong>Đại dương xanh</strong> (cầu cao, cung thấp), <strong>Dẫn đầu bão hòa</strong> (cầu cao, cung cao), <strong>Ngọc ngách</strong> (cầu thấp, cung thấp) và <strong>Ưu tiên thấp</strong>.', lang);
-      setElText;
-      setElText(document.querySelector('#s10 .page-full .h3-sub'), 'Chỉ mục Cung – Cầu Thị trường Thể loại', lang);
-      setElText(document.querySelector('label[for="marketSearch"]'), 'Tìm kiếm thể loại', lang);
+      if (s10P[0]) setElHtml(s10P[0], lang === 'vi'
+        ? 'Phân loại 16 thể loại thành 4 nhóm chiến lược: <strong>Đại dương xanh</strong> (nhu cầu cao, ít cạnh tranh — ưu tiên đầu tư), <strong>Dẫn đầu bão hòa</strong>, <strong>Thị trường ngách</strong> và <strong>Ưu tiên thấp</strong>.'
+        : 'Classifying all 16 genres into four strategic quadrants: <strong>Blue Ocean</strong> (high demand, low competition — top priority), <strong>Saturated Leaders</strong>, <strong>Niche Gems</strong>, and <strong>Low Priority</strong>.', lang);
+      if (s10P[1]) s10P[1].style.display = 'none';
+      setElText(document.querySelector('#s10 .page-full .h3-sub'), 'Bảng tra cứu Cung – Cầu theo thể loại', lang);
+      setElText(document.querySelector('label[for="marketSearch"]'), 'Tìm thể loại', lang);
       const searchEl = document.getElementById('marketSearch');
-      if (searchEl) searchEl.placeholder = lang === 'vi' ? 'Lọc theo tên thể loại…' : 'Filter by genre name…';
-      setAttrLang(document.getElementById('marketRegionFilters'), 'aria-label', 'Lọc thể loại theo góc phần tư thị trường', lang);
+      if (searchEl) searchEl.placeholder = lang === 'vi' ? 'Nhập tên thể loại…' : 'Filter by genre…';
       document.querySelectorAll('[data-mregion]').forEach(btn => {
         const reg = btn.getAttribute('data-mregion');
         setElText(btn, trTerm(reg), lang);
       });
       setElText(document.getElementById('downloadCsvBtn'), 'Tải CSV ↓', lang);
+
 
       // Footer Colophon
       setElText(document.querySelector('footer.colophon .logotype-title'), 'Phân tích tầng Gold', lang);
@@ -4128,7 +4052,7 @@
       setElText(colMicros[3], 'Tự động Cập nhật Hằng tuần', lang);
       const colPs = document.querySelectorAll('footer.colophon .colophon-col p');
       setElText(colPs[0], 'Jikan API v4 (/v4/manga) → Apache Kafka (raw_manga) → MinIO S3 (Bronze Parquet, Snappy) → Apache Airflow (DAG lũy đẳng: raw/ → processed/) → PostgreSQL JSONB → dbt-postgres (8 mô hình, 15/15 kiểm thử đạt).', lang);
-      setElText, Tỷ lệ Tương tác (voters / members), Ma trận Cung–Cầu và Điểm Cơ hội 0–100 (50 % chất lượng, 30 % trung thành, 20 % dư địa).', lang);
+      setElText(document.querySelector('footer .colophon-note'), 'Dữ liệu được chuẩn hóa qua PostgreSQL & dbt-postgres và tự động cập nhật hàng tuần từ Jikan API.', lang);
       setElText(colPs[2], 'GitHub Actions (.github/workflows/update_data.yml) chạy scripts/refresh_data.py mỗi Thứ Hai lúc 00:00 UTC để xuất data/mangaflow_gold.json và làm mới các khóa const DATA trong index.html.', lang);
       setElText(document.querySelector('footer.colophon .back-top'), 'Về đầu trang ↑', lang);
 
