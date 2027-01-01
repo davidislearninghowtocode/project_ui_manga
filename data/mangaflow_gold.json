@@ -1,0 +1,2406 @@
+{
+  "exported_at": "2027-01-01T04:40:48.172431Z",
+  "kpi_summary": {
+    "total_titles": 75,
+    "avg_score": 7.12,
+    "median_score": 7.06,
+    "top_10_pct_score": 7.69,
+    "total_members": 359238,
+    "avg_members_per_title": 4790,
+    "avg_loyalty_rate": 0.94,
+    "avg_engagement_rate": 40.33,
+    "publishing_pct": 0.0,
+    "last_updated_at": "2026-05-19 10:54:16.257599+00:00"
+  },
+  "genre_market": [
+    {
+      "genre_name": "Award Winning",
+      "title_count": 6,
+      "total_members": 79901,
+      "avg_members": 13317,
+      "avg_score": 7.73,
+      "avg_weighted_score": 7.61,
+      "avg_loyalty_rate": 2.02,
+      "avg_engagement_rate": 31.28,
+      "market_quadrant": "Blue Ocean"
+    },
+    {
+      "genre_name": "Horror",
+      "title_count": 5,
+      "total_members": 61629,
+      "avg_members": 12326,
+      "avg_score": 7.31,
+      "avg_weighted_score": 7.33,
+      "avg_loyalty_rate": 1.51,
+      "avg_engagement_rate": 33.05,
+      "market_quadrant": "Blue Ocean"
+    },
+    {
+      "genre_name": "Supernatural",
+      "title_count": 11,
+      "total_members": 87972,
+      "avg_members": 7997,
+      "avg_score": 7.36,
+      "avg_weighted_score": 7.35,
+      "avg_loyalty_rate": 1.35,
+      "avg_engagement_rate": 37.22,
+      "market_quadrant": "Blue Ocean"
+    },
+    {
+      "genre_name": "Romance",
+      "title_count": 25,
+      "total_members": 182868,
+      "avg_members": 7315,
+      "avg_score": 7.35,
+      "avg_weighted_score": 7.35,
+      "avg_loyalty_rate": 1.09,
+      "avg_engagement_rate": 44.1,
+      "market_quadrant": "Saturated Leaders"
+    },
+    {
+      "genre_name": "Adventure",
+      "title_count": 8,
+      "total_members": 58418,
+      "avg_members": 7302,
+      "avg_score": 7.04,
+      "avg_weighted_score": 7.11,
+      "avg_loyalty_rate": 1.28,
+      "avg_engagement_rate": 31.27,
+      "market_quadrant": "Blue Ocean"
+    },
+    {
+      "genre_name": "Sci-Fi",
+      "title_count": 13,
+      "total_members": 87614,
+      "avg_members": 6740,
+      "avg_score": 7.18,
+      "avg_weighted_score": 7.23,
+      "avg_loyalty_rate": 1.32,
+      "avg_engagement_rate": 30.07,
+      "market_quadrant": "Saturated Leaders"
+    },
+    {
+      "genre_name": "Action",
+      "title_count": 20,
+      "total_members": 126799,
+      "avg_members": 6340,
+      "avg_score": 7.11,
+      "avg_weighted_score": 7.15,
+      "avg_loyalty_rate": 1.28,
+      "avg_engagement_rate": 33.68,
+      "market_quadrant": "Saturated Leaders"
+    },
+    {
+      "genre_name": "Mystery",
+      "title_count": 5,
+      "total_members": 29116,
+      "avg_members": 5823,
+      "avg_score": 7.42,
+      "avg_weighted_score": 7.39,
+      "avg_loyalty_rate": 1.34,
+      "avg_engagement_rate": 38.38,
+      "market_quadrant": "Blue Ocean"
+    },
+    {
+      "genre_name": "Drama",
+      "title_count": 30,
+      "total_members": 170990,
+      "avg_members": 5700,
+      "avg_score": 7.21,
+      "avg_weighted_score": 7.25,
+      "avg_loyalty_rate": 1.01,
+      "avg_engagement_rate": 40.45,
+      "market_quadrant": "Low Priority"
+    },
+    {
+      "genre_name": "Comedy",
+      "title_count": 22,
+      "total_members": 120972,
+      "avg_members": 5499,
+      "avg_score": 7.17,
+      "avg_weighted_score": 7.23,
+      "avg_loyalty_rate": 1.04,
+      "avg_engagement_rate": 41.57,
+      "market_quadrant": "Low Priority"
+    },
+    {
+      "genre_name": "Slice of Life",
+      "title_count": 3,
+      "total_members": 9272,
+      "avg_members": 3091,
+      "avg_score": 7.16,
+      "avg_weighted_score": 7.22,
+      "avg_loyalty_rate": 0.89,
+      "avg_engagement_rate": 42.51,
+      "market_quadrant": "Niche Gems"
+    },
+    {
+      "genre_name": "Ecchi",
+      "title_count": 2,
+      "total_members": 5540,
+      "avg_members": 2770,
+      "avg_score": 7.04,
+      "avg_weighted_score": 7.07,
+      "avg_loyalty_rate": 0.35,
+      "avg_engagement_rate": 43.02,
+      "market_quadrant": "Niche Gems"
+    },
+    {
+      "genre_name": "Fantasy",
+      "title_count": 14,
+      "total_members": 32059,
+      "avg_members": 2290,
+      "avg_score": 6.98,
+      "avg_weighted_score": 7.07,
+      "avg_loyalty_rate": 0.9,
+      "avg_engagement_rate": 36.68,
+      "market_quadrant": "Low Priority"
+    },
+    {
+      "genre_name": "Erotica",
+      "title_count": 18,
+      "total_members": 26406,
+      "avg_members": 1467,
+      "avg_score": 6.92,
+      "avg_weighted_score": 7.06,
+      "avg_loyalty_rate": 0.28,
+      "avg_engagement_rate": 48.92,
+      "market_quadrant": "Low Priority"
+    },
+    {
+      "genre_name": "Boys Love",
+      "title_count": 26,
+      "total_members": 38056,
+      "avg_members": 1464,
+      "avg_score": 6.89,
+      "avg_weighted_score": 7.04,
+      "avg_loyalty_rate": 0.4,
+      "avg_engagement_rate": 48.02,
+      "market_quadrant": "Low Priority"
+    },
+    {
+      "genre_name": "Sports",
+      "title_count": 1,
+      "total_members": 425,
+      "avg_members": 425,
+      "avg_score": 6.66,
+      "avg_weighted_score": 7.0,
+      "avg_loyalty_rate": 0.0,
+      "avg_engagement_rate": 41.65,
+      "market_quadrant": "Niche Gems"
+    }
+  ],
+  "demographic_market": [
+    {
+      "demographic_name": "Shoujo",
+      "title_count": 20,
+      "total_members": 129892,
+      "avg_members": 6495,
+      "avg_score": 7.3,
+      "avg_loyalty_rate": 1.12,
+      "avg_engagement_rate": 40.89
+    },
+    {
+      "demographic_name": "Shounen",
+      "title_count": 11,
+      "total_members": 100521,
+      "avg_members": 9138,
+      "avg_score": 7.32,
+      "avg_loyalty_rate": 1.94,
+      "avg_engagement_rate": 34.3
+    },
+    {
+      "demographic_name": "Seinen",
+      "title_count": 8,
+      "total_members": 65236,
+      "avg_members": 8155,
+      "avg_score": 7.1,
+      "avg_loyalty_rate": 1.07,
+      "avg_engagement_rate": 35.56
+    },
+    {
+      "demographic_name": "Unspecified",
+      "title_count": 32,
+      "total_members": 49491,
+      "avg_members": 1547,
+      "avg_score": 6.89,
+      "avg_loyalty_rate": 0.44,
+      "avg_engagement_rate": 43.05
+    },
+    {
+      "demographic_name": "Josei",
+      "title_count": 4,
+      "total_members": 14098,
+      "avg_members": 3525,
+      "avg_score": 7.35,
+      "avg_loyalty_rate": 1.03,
+      "avg_engagement_rate": 41.88
+    }
+  ],
+  "content_drivers": [
+    {
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "title_count": 58,
+      "avg_score": 7.02,
+      "avg_weighted_score": 7.12,
+      "avg_loyalty_rate": 0.69,
+      "avg_engagement_rate": 42.96,
+      "avg_members": 3602
+    },
+    {
+      "status_group": "Finished",
+      "chapter_bucket": "50-150",
+      "title_count": 10,
+      "avg_score": 7.53,
+      "avg_weighted_score": 7.49,
+      "avg_loyalty_rate": 1.71,
+      "avg_engagement_rate": 31.99,
+      "avg_members": 10701
+    },
+    {
+      "status_group": "Finished",
+      "chapter_bucket": "150-300",
+      "title_count": 2,
+      "avg_score": 6.87,
+      "avg_weighted_score": 6.99,
+      "avg_loyalty_rate": 1.52,
+      "avg_engagement_rate": 29.59,
+      "avg_members": 1938
+    },
+    {
+      "status_group": "Finished",
+      "chapter_bucket": "300+",
+      "title_count": 2,
+      "avg_score": 7.82,
+      "avg_weighted_score": 7.72,
+      "avg_loyalty_rate": 3.19,
+      "avg_engagement_rate": 33.48,
+      "avg_members": 18014
+    },
+    {
+      "status_group": "Finished",
+      "chapter_bucket": "Unknown",
+      "title_count": 2,
+      "avg_score": 7.16,
+      "avg_weighted_score": 7.15,
+      "avg_loyalty_rate": 0.81,
+      "avg_engagement_rate": 30.09,
+      "avg_members": 1202
+    },
+    {
+      "status_group": "Other",
+      "chapter_bucket": "<50",
+      "title_count": 1,
+      "avg_score": 7.32,
+      "avg_weighted_score": 7.19,
+      "avg_loyalty_rate": 2.58,
+      "avg_engagement_rate": 27.06,
+      "avg_members": 1009
+    }
+  ],
+  "licensing_candidates": [
+    {
+      "manga_id": 214,
+      "title": "Kidou Senshi Gundam: The Origin",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "50-150",
+      "total_chapters": 112,
+      "published_year": 2001,
+      "score": 8.62,
+      "weighted_score": 8.49,
+      "total_voters": 5249,
+      "members": 19529,
+      "favorites": 856,
+      "loyalty_rate": 4.38,
+      "engagement_rate": 26.88,
+      "opportunity_score": 52.8,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "High fan loyalty with low market saturation (Hidden Gem)",
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "demographics": [
+        "Shounen"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/1/151300l.jpg",
+      "synopsis": "Zeon ace pilot, Commander Char Aznable, thought he could foil the Federation's plan to build a mobile suit by attacking their research base on colony Side 7. He was wrong. With a prototype already active, the besieged Federation forces strike back using their new weapon, the mobile suit Gundam, with devastating consequences. Amidst the fighting, young electronics wizard Amuro Ray is determined not to let his friends and family die in the crossfire. But what can one boy do to repel a squad of mobile suit-clad invaders?\n\n(Source: VIZ Media)"
+    },
+    {
+      "manga_id": 160,
+      "title": "School Rumble",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "300+",
+      "total_chapters": 345,
+      "published_year": 2002,
+      "score": 8.04,
+      "weighted_score": 8.01,
+      "total_voters": 14759,
+      "members": 32157,
+      "favorites": 1533,
+      "loyalty_rate": 4.77,
+      "engagement_rate": 45.9,
+      "opportunity_score": 47.8,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "High fan loyalty with low market saturation (Hidden Gem)",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "demographics": [
+        "Shounen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/5267l.jpg",
+      "synopsis": "She...is a second-year high school student with a single all-consuming question: Will the boy she likes ever really notice her? He...is the school's most notorious juvenile delinquent and he's suddenly come to a shocking realization: He's got a huge crush, and now he must tell her how he feels. Life-changing obsessions, colossal foul-ups, grand schemes, deep-seated anxieties, and raging hormones—School Rumble portrays high school as it really is: over-the-top comedy!\n\n(Source: Kodansha USA)"
+    },
+    {
+      "manga_id": 220,
+      "title": "Aventura",
+      "manga_type": "Manga",
+      "status_group": "Other",
+      "chapter_bucket": "<50",
+      "total_chapters": 39,
+      "published_year": 2005,
+      "score": 7.32,
+      "weighted_score": 7.19,
+      "total_voters": 273,
+      "members": 1009,
+      "favorites": 26,
+      "loyalty_rate": 2.58,
+      "engagement_rate": 27.06,
+      "opportunity_score": 46.8,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "demographics": [
+        "Shounen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/5261l.jpg",
+      "synopsis": "Lewin Randit is a first-year student attending the Gaius School of Witchcraft and Wizardry—except that he shows no aptitude for magic. Currently in training as a Swordsman, Lewin is constantly picked on by classmates and teachers alike for his lack of talent. But one day in the library, Lewin makes a couple of friends from the Magic division, and for the first time ever there are people who actually enjoy his company. However, a visit to the Magic division's labs goes awry when Lewin and his new friends accidentally unleash an army of undead! Now a team of inexperienced first-year students must fend off a magical dilemma that even the school professors would have trouble with.\n\n(Source: ANN)"
+    },
+    {
+      "manga_id": 158,
+      "title": "Ghost Hunt",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 43,
+      "published_year": 1997,
+      "score": 8.33,
+      "weighted_score": 8.24,
+      "total_voters": 6440,
+      "members": 18032,
+      "favorites": 522,
+      "loyalty_rate": 2.89,
+      "engagement_rate": 35.71,
+      "opportunity_score": 46.3,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "High-rated completed series with predictable translation cost",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Romance",
+        "Supernatural"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/2/181311l.jpg",
+      "synopsis": "Mai Taniyama's school has an ancient, abandoned, and allegedly cursed building. Whenever it is about to be torn down, a series of unsettling deaths occur and halt the demolition. To prove it is haunted, Mai and her friends try to summon a specter by telling ghost stories. No ghosts appear, but the group encounters Kazuya Shibuya, a 17-year-old transfer student. Though her friends are charmed by Kazuya's attractive looks and great manners, Mai does not trust him.\n\nFollowing a mishap, Mai discovers Kazuya's real identity as the president of Shibuya Psychic Research, a group hired by the school principal to investigate the building's rumored paranormal activity. As a consequence of her actions, Mai must temporarily help Kazuya if she does not want to pay him damages. Joined by other individuals experienced with the supernatural—former Buddhist monk Houshou Takigawa, self-proclaimed Shinto priestess Ayako Matsusaki, famous medium Masako Hara, and Catholic priest John Brown—Mai and Kazuya must uncover the mystery surrounding the building before any more innocent lives are lost.\n\n[Written by MAL Rewrite]"
+    },
+    {
+      "manga_id": 224,
+      "title": "Camera Camera Camera",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 13,
+      "published_year": 2002,
+      "score": 6.73,
+      "weighted_score": 7.01,
+      "total_voters": 199,
+      "members": 453,
+      "favorites": 2,
+      "loyalty_rate": 0.44,
+      "engagement_rate": 43.93,
+      "opportunity_score": 43.4,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Comedy",
+        "Slice of Life"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/30593l.jpg",
+      "synopsis": "Akira Togawa is a normal teenager: he goes to an average high school, he plays video games, he's in love with his step-brother, he's harassed by lecherous photographers, picked on by mischievous little boys, insulted by possessive young women...you get the idea. When a scruffy photographer by the name of Kaoru Nakahara has a premonition of love (or so he says) and takes a campus photography job, he ends up meeting Akira and falls head over heels. Will Akira learn to love the persistent pervert, or will he cling to his beloved brother?\n\n(Source: Juné Manga)"
+    },
+    {
+      "manga_id": 161,
+      "title": "Brigadoon: Marin to Melan",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 10,
+      "published_year": 2000,
+      "score": 6.67,
+      "weighted_score": 6.97,
+      "total_voters": 245,
+      "members": 613,
+      "favorites": 6,
+      "loyalty_rate": 0.98,
+      "engagement_rate": 39.97,
+      "opportunity_score": 43.4,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "demographics": [
+        "Shounen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/200076l.jpg",
+      "synopsis": "Imagine waking up one day to find that the sky around has been engulfed by an unidentifiable mechanical presence. Imagine that this new sky opens up and releases a Monomakia, a living weapon, whose sole purpose is to end your life. That's exactly what happens to 13-year-old Marin Asagi, an orphaned girl living in an alternate version of Tokyo in the 1970's. Young Marin's only chance to survive rests with Melan Blue, the Gun-Swordsman, who is destined to protect her. With arms made of weapons, the power of flight, and retractable body armor, Melan is a powerful bodyguard indeed.\n\nWho is sending the Monamakia? Why do they want Marin dead? Who sent Melan to protect her? What is the secret of Brigadoon? With her new protector by her side Marin sets out across two worlds to discover the answers.\n\n(Source: MU)"
+    },
+    {
+      "manga_id": 227,
+      "title": "Taiyou no Shita de Warae",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 5,
+      "published_year": 1999,
+      "score": 6.97,
+      "weighted_score": 7.07,
+      "total_voters": 263,
+      "members": 547,
+      "favorites": 1,
+      "loyalty_rate": 0.18,
+      "engagement_rate": 48.08,
+      "opportunity_score": 42.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Comedy",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/2/33042l.jpg",
+      "synopsis": "After seriously injuring an opponent in a boxing match-Sohei quits his dream of ever being a pro boxer. Ten years later, after a string of failed jobs and relationships, his friend Chika finally convinces him to get back into boxing. But where Sohei was once champ material, he is now 25 years old (over the hill in boxing years) and must play catch up with all the 18-year-olds at the gym. To make things worse, Chika’s been secretly in love with Sohei for years, and has about had it with waiting for Sohei to figure it out. With his upcoming pro test, his squabbles with the youngsters in the boxing club, and Chika’s increasingly bold advances, will Sohei finally find some direction and happiness in his life?\n\n(Source: Juné Manga)"
+    },
+    {
+      "manga_id": 195,
+      "title": "Zig x Zag",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 8,
+      "published_year": 2000,
+      "score": 6.66,
+      "weighted_score": 7.0,
+      "total_voters": 177,
+      "members": 425,
+      "favorites": 0,
+      "loyalty_rate": 0.0,
+      "engagement_rate": 41.65,
+      "opportunity_score": 42.2,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/1028l.jpg",
+      "synopsis": "In an attempt to see her dad again, Yuuki and her brother Hiroaki decide to make a championship baseball team. Iria, the new transfer student, who is an oddball has star pitching potential. Yuuki forces him to join her team picking up others as they go along. \n\n(Source: MegKF)"
+    },
+    {
+      "manga_id": 193,
+      "title": "Zig☆Zag",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 44,
+      "published_year": 2004,
+      "score": 6.98,
+      "weighted_score": 7.06,
+      "total_voters": 306,
+      "members": 987,
+      "favorites": 13,
+      "loyalty_rate": 1.32,
+      "engagement_rate": 31.0,
+      "opportunity_score": 42.1,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/3/171468l.jpg",
+      "synopsis": "Freshly enrolled in Seifuu Academy, Takaaki Asakura (aka. Taiyou*-kun) is now living in a boys' dormitory. He has a strange and incomprehensible roommate named Sonoh Kirihara. Furthermore, his neighbor is Tatsuki Suwa, whom he hasn't seen since elementary school!? Meanwhile, he becomes friends with his classmates, Saho and Mei, and has high hopes for his new school life!\n\n(Source: Maboroshi Scanlation)\n\nIncluded one-shot:\nVolume 4: Heaven Company"
+    },
+    {
+      "manga_id": 164,
+      "title": "Nousatsu Junkie",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "50-150",
+      "total_chapters": 96,
+      "published_year": 2003,
+      "score": 8.07,
+      "weighted_score": 7.99,
+      "total_voters": 5534,
+      "members": 13876,
+      "favorites": 281,
+      "loyalty_rate": 2.03,
+      "engagement_rate": 39.88,
+      "opportunity_score": 41.5,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "High-rated completed series with predictable translation cost",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/170561l.jpg",
+      "synopsis": "Naka is an aspiring young model with a problem: her face tenses up into a terrifying spectacle whenever she gets nervous on photo shoots! Naka's rival is Umi, the hottest model at their agency. But Naka soon discovers Umi's secret—and hilarity ensues behind the cameras!\n\n(Source: TokyoPop)\n\nIncluded one-shots:\nVolume 6: Nozoite Mitakute Shikatanai (Peeping)\nVolume 11: Kaeru ga Iku Taiwan na Hibi"
+    },
+    {
+      "manga_id": 206,
+      "title": "Kidou Senshi Gundam 0079",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "50-150",
+      "total_chapters": 72,
+      "published_year": 1993,
+      "score": 7.32,
+      "weighted_score": 7.2,
+      "total_voters": 346,
+      "members": 1276,
+      "favorites": 13,
+      "loyalty_rate": 1.02,
+      "engagement_rate": 27.12,
+      "opportunity_score": 41.4,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Sci-Fi"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/301412l.jpg",
+      "synopsis": "Mobile Suit Gundam 0079 is retelling of the story remembered so well in Japan-of a war occurring on Earth's not-so-far-off future, when humanity's millions living in orbiting space colonies begin to push for their independence from the government of Earth, and new weapon called a \"Mobile suit\" becomes the deciding factor in battle....\n\n(Source: VIZ Media)"
+    },
+    {
+      "manga_id": 171,
+      "title": "Deai",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 8,
+      "published_year": null,
+      "score": 7.23,
+      "weighted_score": 7.17,
+      "total_voters": 399,
+      "members": 1213,
+      "favorites": 11,
+      "loyalty_rate": 0.91,
+      "engagement_rate": 32.89,
+      "opportunity_score": 41.0,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Drama"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/152535l.jpg",
+      "synopsis": "A continuation of the gripping and cutting-edge Confidential Confessions, this series deals exclusively with the seedy underbelly of the sex industry. Using emotionally moving storylines and multi-dimensional characters, here is a shocking look into the hard-hitting issues that teens face today. Enlightening without being preachy, Confidential Confessions speaks to teens in a heartfelt, authentic way. \n\n(Source: Tokyopop)"
+    },
+    {
+      "manga_id": 226,
+      "title": "Mizu Nurumu",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 6,
+      "published_year": 2000,
+      "score": 6.93,
+      "weighted_score": 7.04,
+      "total_voters": 359,
+      "members": 665,
+      "favorites": 0,
+      "loyalty_rate": 0.0,
+      "engagement_rate": 53.98,
+      "opportunity_score": 41.0,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/249350l.jpg",
+      "synopsis": "Yusuke Onishi easily gets crushes on everybody and anybody, but never succeeds in love. That is, until the day he meets and falls in love with his new neighbor—a mature single parent. Yusuke has finally met his match. But his match just happens to be a guy! This is a classic oyaji-uke of an unexpected love between two people, one younger, one older.\n\n(Source: Deux)\n\nIncluded one-shots\nWildman Blues"
+    },
+    {
+      "manga_id": 208,
+      "title": "Naichaisou yo.",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 8,
+      "published_year": 2002,
+      "score": 6.65,
+      "weighted_score": 6.97,
+      "total_voters": 226,
+      "members": 688,
+      "favorites": 3,
+      "loyalty_rate": 0.44,
+      "engagement_rate": 32.85,
+      "opportunity_score": 41.0,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/5489l.jpg",
+      "synopsis": "1. Sky-Blue Elegy\n2. The Mer-Prince\n3. Milk Robot\n4. Second Hand\n5. Words to Send\n6. Celluloid Closet\n7. Almost Crying\n8. The Taste of First Love"
+    },
+    {
+      "manga_id": 211,
+      "title": "Kurumi no Naka",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "Unknown",
+      "total_chapters": null,
+      "published_year": 2002,
+      "score": 6.95,
+      "weighted_score": 7.06,
+      "total_voters": 235,
+      "members": 673,
+      "favorites": 0,
+      "loyalty_rate": 0.0,
+      "engagement_rate": 34.92,
+      "opportunity_score": 40.9,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Drama",
+        "Romance",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/6148l.jpg",
+      "synopsis": "This is the story of Nakai, a filmmaking apprentice, and Tanizaki, the owner of the art gallery In the Walnut. The two of them have been friendly since their days studying art at university, and now their friendship is giving way to a burgeoning relationship. It's hard to get a grip on ordinary Tanizaki, and in reality there's another side to him—a con man side…! Touko Kawai provides a prescription for love in her latest popular series!\n\n(Source: Juné Manga)"
+    },
+    {
+      "manga_id": 218,
+      "title": "Bokura no Oukoku",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 27,
+      "published_year": 2000,
+      "score": 7.44,
+      "weighted_score": 7.32,
+      "total_voters": 910,
+      "members": 2006,
+      "favorites": 35,
+      "loyalty_rate": 1.74,
+      "engagement_rate": 45.36,
+      "opportunity_score": 40.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/170877l.jpg",
+      "synopsis": "Upon the death of his grandmother, country boy Akira Nonaka is taken in by the immensely wealthy and powerful Takatou family. there, he is told that he is a candidate to become next heir to the Takatou name. However, there is another candidate—the princely, handsome Rei, who turns out to be a cousin of Akira's. Far from being competitive, Rei shows no interest in the prospect of inheritance, and instead takes an immediate liking to Akira. Rei's aggressive shows of affection muddle the naive country boy, until Akira begins to discover a budding attraction towards Rei within himself.\n\n(Source: DMP)"
+    },
+    {
+      "manga_id": 228,
+      "title": "Silent Möbius",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "Unknown",
+      "total_chapters": null,
+      "published_year": 1991,
+      "score": 7.36,
+      "weighted_score": 7.23,
+      "total_voters": 437,
+      "members": 1730,
+      "favorites": 28,
+      "loyalty_rate": 1.62,
+      "engagement_rate": 25.26,
+      "opportunity_score": 40.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/4/278215l.jpg",
+      "synopsis": "In the 21st century, just when the human race needs new heroes, the Lucifer Hawks enter Earth's dimension. The members of the A.M.P., six young women with incredible powers, are set to defend the human race against these monstrous entities from another world.\n\n(Source: VIZ Media)"
+    },
+    {
+      "manga_id": 183,
+      "title": "Zoku Shishunki Miman Okotowari",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 10,
+      "published_year": 1992,
+      "score": 6.89,
+      "weighted_score": 7.05,
+      "total_voters": 223,
+      "members": 711,
+      "favorites": 1,
+      "loyalty_rate": 0.14,
+      "engagement_rate": 31.36,
+      "opportunity_score": 40.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/199144l.jpg",
+      "synopsis": "Asuka, who lived in Hokkaido with her mother, moves to Tokyo to look for her father she has never even met before. When she gets to his house, he is not there, only his children who claim they have never met their father either. Asuka decides to stay with her \"brother\" and \"sister\" while she looks for their father. Her two \"siblings\" are living alone and things sorta complicate when Asuka and her \"brother\" start to fall for each other...\n\n(Source: MU)"
+    },
+    {
+      "manga_id": 233,
+      "title": "Nakagami-ke no Ichizoku",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 4,
+      "published_year": 2005,
+      "score": 6.86,
+      "weighted_score": 7.01,
+      "total_voters": 331,
+      "members": 796,
+      "favorites": 3,
+      "loyalty_rate": 0.38,
+      "engagement_rate": 41.58,
+      "opportunity_score": 40.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Comedy",
+        "Romance",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/31109l.jpg",
+      "synopsis": "Haruka Iijima and Tokio Nakagami are student and teacher... and star-crossed lovers! If their forbidden relationship weren't enough trouble, they also have to deal with the rest of Tokio's family, the strange and insane Nakagami Clan! Not only are the Nakagamis all devastatingly gorgeous and apparently ageless, they're all completely obsessed with Tokio- and that means nothing but trouble! Can Haruka and Tokio keep their love alive in the face of such utter weirdness?\n\n(Source: Juné Manga)"
+    },
+    {
+      "manga_id": 166,
+      "title": "Chou Shinri Genshou Nouryokusha Nanaki",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 17,
+      "published_year": 2003,
+      "score": 7.06,
+      "weighted_score": 7.09,
+      "total_voters": 391,
+      "members": 969,
+      "favorites": 6,
+      "loyalty_rate": 0.62,
+      "engagement_rate": 40.35,
+      "opportunity_score": 40.6,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/272909l.jpg",
+      "synopsis": "After being hit by a car, strange things begin to happen around Nanaki Shunsuke. He is eventually approached by another young man named Ao, who tells Nanaki that he has been sending Ao his telepathic \"voice,\" and that the accident seems to have awakened some sort of supernatural powers within Nanaki.\n\nThough less than enthusiastic about the idea, Nanaki eventually agrees to join LOCK, The Paranormal Investigations Agency, and partner up with Ao to investigate various cases dealing with the supernatural. However, Nanaki's powers are rather unstable, and Ao seems to have some reason to carry a great mistrust and annoyance for his new partner, making Nanaki's days in his new position a rather trying ordeal. But as they work alongside one another in their pathetically understaffed branch of LOCK, the two find ways they might manage to keep working together, perhaps even without getting the other killed in the process.\n\n(Source: MU)\n\nIncluded one-shot:\nVolume 3: Divine: Bokura wa Hikari wo Mita"
+    },
+    {
+      "manga_id": 180,
+      "title": "Zurui Otoko",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 6,
+      "published_year": 2001,
+      "score": 6.24,
+      "weighted_score": 6.83,
+      "total_voters": 242,
+      "members": 524,
+      "favorites": 0,
+      "loyalty_rate": 0.0,
+      "engagement_rate": 46.18,
+      "opportunity_score": 39.8,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/5/1347l.jpg",
+      "synopsis": "Collection of oneshots.\n\n1) A strange man hired a younger man to act as his new lover to get rid of his ex-boyfriend who's stalking him. It turns out the younger man is a student in the class of the older man... Sweet and a bit of angst.\n\n2) True Blue - Momo and Harumi are childhood friends, and Harumi has always relied on Momo. One day he sees Momo walk into a hotel with an older man.\n\n3-5) The Lover in the secret room - Kou and Natsume are good friends and also happens to the Captain and Assistant Captain on the schools soccer team. Natsume has always liked Kou, until he finds out that Kou is going to study abroad in France. Oda, who's also on the team has liked Natsume from afar. He confesses his feelings for him and then chains him up in his home. (slight bondage)\n\n6) Kaoru and Sei have been living together ever since Kaorus' dad was sent overseas for work. Kaoru catches Sei making out. Sei tells him that he likes someone else, but he can never be with him.\n\n(From: Manga Fox)"
+    },
+    {
+      "manga_id": 188,
+      "title": "Kindan no Koi de Ikou",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "50-150",
+      "total_chapters": 50,
+      "published_year": 2001,
+      "score": 7.77,
+      "weighted_score": 7.63,
+      "total_voters": 1877,
+      "members": 4265,
+      "favorites": 70,
+      "loyalty_rate": 1.64,
+      "engagement_rate": 44.01,
+      "opportunity_score": 39.1,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "demographics": [
+        "Josei"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/5/5717l.jpg",
+      "synopsis": "Hisako is saved by a beautiful wolf that turns into an even more beautiful man...but can a relationship like this work!? The continuation of the story of Hisako and Yato seen in Kindan no Koi wo Shiyou and Zoku Kindan no Koi wo Shiyou!\n\n(Source: ShojoMagic)"
+    },
+    {
+      "manga_id": 172,
+      "title": "Corrector Yui",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 11,
+      "published_year": 1999,
+      "score": 6.55,
+      "weighted_score": 6.91,
+      "total_voters": 293,
+      "members": 864,
+      "favorites": 5,
+      "loyalty_rate": 0.58,
+      "engagement_rate": 33.91,
+      "opportunity_score": 39.1,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/2/178097l.jpg",
+      "synopsis": "In the year 2020, computers are everywhere. From digital teachers to cars that drive themselves, computers are an integral part of everyone's lives—everyone's, that is, except Yui Kasuga's. The 14-year-old daydreamer can't tell a Pentium chip from a Dorito! Very shortly, she will be called on to save the world from the mother of all computer viruses... and she can't even be bothered to stay awake in class!\n\n(Source: MU)"
+    },
+    {
+      "manga_id": 201,
+      "title": "Kidou Keisatsu Patlabor",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "50-150",
+      "total_chapters": 91,
+      "published_year": 1988,
+      "score": 7.77,
+      "weighted_score": 7.5,
+      "total_voters": 713,
+      "members": 3331,
+      "favorites": 48,
+      "loyalty_rate": 1.44,
+      "engagement_rate": 21.4,
+      "opportunity_score": 39.0,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "demographics": [
+        "Shounen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/194559l.jpg",
+      "synopsis": "In the near future, large mecha called Labors are made to assist in various reconstruction projects in major countries around the world that are being threatened by global warming. In Japan, the government has enacted Project Babylon in order to conduct land reclamation. Labors are also being pressed into police and military service aside from civilian use.\n\nHowever, terrorists are now attempting to use labors to make themselves heard, as well as common criminals, thugs and guerrillas. The National Police Agency established the Special Vehicles Division, an all-labor task force to combat the potential use of labors for criminal/terrorist activities.\n\n(Source: MU)"
+    },
+    {
+      "manga_id": 200,
+      "title": "Tsumasaki ni Kiss",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 8,
+      "published_year": 2005,
+      "score": 7.5,
+      "weighted_score": 7.36,
+      "total_voters": 918,
+      "members": 1663,
+      "favorites": 5,
+      "loyalty_rate": 0.3,
+      "engagement_rate": 55.2,
+      "opportunity_score": 38.5,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Drama",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/4927l.jpg",
+      "synopsis": "Yakuza heir Homura Yasobe has a secret lover, the young businessman Touji Karasuma. A resourceful man who will do whatever it takes to succeed; Touji is in fact the noble son of the rival company competing with Homura. If anyone were to find out, it would mean war between the groups! But can the two keep their rendezvous secret? An adult story of secret love between heirs with lives hanging in the balance! (Source: DMP)"
+    },
+    {
+      "manga_id": 207,
+      "title": "Alcohol, Shirt, and Kiss",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 9,
+      "published_year": 2004,
+      "score": 6.87,
+      "weighted_score": 7.01,
+      "total_voters": 398,
+      "members": 882,
+      "favorites": 1,
+      "loyalty_rate": 0.11,
+      "engagement_rate": 45.12,
+      "opportunity_score": 38.5,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/5897l.jpg",
+      "synopsis": "Crushed beneath the weight of lost love, Naru hopes to mend his broken heart by drinking his nights away with fellow detective Kita. The morning after their third night of drinking… they wake up naked? The cute but rough and wicked couple has arrived! (Source: DMP)"
+    },
+    {
+      "manga_id": 198,
+      "title": "Gravity Eyes",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 8,
+      "published_year": 2007,
+      "score": 7.6,
+      "weighted_score": 7.46,
+      "total_voters": 1174,
+      "members": 2056,
+      "favorites": 11,
+      "loyalty_rate": 0.54,
+      "engagement_rate": 57.1,
+      "opportunity_score": 38.4,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/3/17732l.jpg",
+      "synopsis": "This series is a spin-off of Tsumasaki ni Kiss following the character of Kyouya.\nfrom Dangerous Pleasure\n\nKyouya has left hosting to go to university and work at a regular job. That is when he meets an assistant professor, Kiriya, whose \"cold eyes\" have drawn him in.\n\nKyouya's problems begin with his restaurant boss who he has an emotional attachment to that he doesn't know how to deal with. He turns to Kiriya, who in turn has his own past to get over.\n\nWill Kyouya and Kiriya be able to overcome their pasts and find a future together?\n\nVolume 1 contains the Extra:  The Flower's Name\nVolume 2 contains the Extra:  Love Life"
+    },
+    {
+      "manga_id": 217,
+      "title": "Boku dake no Ousama",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 8,
+      "published_year": 2004,
+      "score": 6.55,
+      "weighted_score": 6.89,
+      "total_voters": 340,
+      "members": 860,
+      "favorites": 3,
+      "loyalty_rate": 0.35,
+      "engagement_rate": 39.53,
+      "opportunity_score": 38.4,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/323885l.jpg",
+      "synopsis": "In the land of magic, a new king is being crowned. However, a mishap during the ceremonial rite causes the royal crest to be accidentally attached to a normal human, Kazuomi. To protect the crest from any villains who may be after it, Mewt, the cute and brave sorcerer, is dispatched to the human world. There, Mewt must live disguised as a girl, and as \"she\" and Kazuomi live under one roof together, the two begin to find themselves attracted to each other... \n\n(Source: Juné)"
+    },
+    {
+      "manga_id": 213,
+      "title": "Binetsu Kakumei",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 7,
+      "published_year": 2000,
+      "score": 6.53,
+      "weighted_score": 6.86,
+      "total_voters": 399,
+      "members": 843,
+      "favorites": 2,
+      "loyalty_rate": 0.24,
+      "engagement_rate": 47.33,
+      "opportunity_score": 38.3,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Fantasy"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/176521l.jpg",
+      "synopsis": "Tatsuki and Oota are two beings from a supernatural, mythical realm, masquerading as \"cousins\" in the human world. Tatsuki is in fact the successor to Ryuu-Ou, the dragon king, and possesses the power of the Nyoi-Houshu, a magical dagger. Oota is a Zashiki Warashi, a protective house-spirit without a home, and is also Tatsuki's subservient lover. When their human classmate, Kouhei Misaki, accidentally witnesses the two having sex, he mistakenly believes that Tatsuki is forcing the quiet Oota into it, and he resolves to break the two apart.\n\n(Source: Juné)"
+    },
+    {
+      "manga_id": 209,
+      "title": "Seiyou Kottou Yougashiten",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 23,
+      "published_year": 1999,
+      "score": 7.65,
+      "weighted_score": 7.54,
+      "total_voters": 1975,
+      "members": 4901,
+      "favorites": 91,
+      "loyalty_rate": 1.86,
+      "engagement_rate": 40.3,
+      "opportunity_score": 38.2,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Award Winning",
+        "Comedy",
+        "Slice of Life"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/279458l.jpg",
+      "synopsis": "A high school crush, a world-class pastry chef, a former middle-weight boxing champion...and a whole lot of cake! Ono has come a long way since the agonizing day in high school when he confessed his love to handsome Tachibana. Now, some 14 years later Ono, a world-class pastry chef and gay playboy has it all. No man can resist Ono's charms (or his cooking skills!), but he has just found a new position under a man named Tachibana. Can this be the only man who resisted his charms, and if so, will the man who once snubbed the \"magically gay\" Ono get his just desserts? And how in the heck did a former middleweight boxing champion wind up as Ono's cake boy?\n\n(Source: DMP)"
+    },
+    {
+      "manga_id": 223,
+      "title": "Café Kichijouji de",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 14,
+      "published_year": 2001,
+      "score": 7.21,
+      "weighted_score": 7.17,
+      "total_voters": 794,
+      "members": 1905,
+      "favorites": 26,
+      "loyalty_rate": 1.36,
+      "engagement_rate": 41.68,
+      "opportunity_score": 38.2,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Comedy",
+        "Supernatural"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/750l.jpg",
+      "synopsis": "\"Irasshai!\" Welcome to the most unruly cafe in Kichijouji and its charming staff of five who have absolutely nothing in common. When tempers rise, so do mop handles, giant boulders and repair bills. Meet Jun, a mild mannered high school student with a sharp tongue and superhuman strength. Tarou, a clean freak with a deadly aim in the art of mopping. Maki, a sloppy, lazy woman chaser. Minagawa, a talented pastry chef equally skilled in the arts of voodoo, and the impulsive, cheerful, though desperately unfortunate Tokumi. A feast of comedy based on the popular Japanese radio drama.\n\n(Source: DMP)"
+    },
+    {
+      "manga_id": 219,
+      "title": "Alive: Saishuu Shinkateki Shounen",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "50-150",
+      "total_chapters": 83,
+      "published_year": 2003,
+      "score": 7.86,
+      "weighted_score": 7.83,
+      "total_voters": 10407,
+      "members": 27562,
+      "favorites": 549,
+      "loyalty_rate": 1.99,
+      "engagement_rate": 37.76,
+      "opportunity_score": 38.0,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "High-rated completed series with predictable translation cost",
+      "genres": [
+        "Adventure",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "demographics": [
+        "Shounen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/185482l.jpg",
+      "synopsis": "Taisuke Kanou is your average 16-year-old student. He has two close friends, Hirose and Megumi. Hirose has trouble with bullies, but Taisuke is always there to defend him, even though he just winds up getting beaten instead of Hirose. During class one day, Taisuke is hit by something unworldly and for that split second, he sees a vision of the universe. As he's walking home from school, he sees a girl fall and die in front of him, but his first thought is jealousy. He later finds out that the strange sensation that hit him is spreading throughout Japan. Those who are struck by it either commit suicide or \"evolve,\" but the comrades that evolve usually have dark intentions for the rest of the world.\n\n(Source: ANN)"
+    },
+    {
+      "manga_id": 225,
+      "title": "Chiisana Glass no Sora",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 9,
+      "published_year": 2000,
+      "score": 6.68,
+      "weighted_score": 6.92,
+      "total_voters": 416,
+      "members": 847,
+      "favorites": 0,
+      "loyalty_rate": 0.0,
+      "engagement_rate": 49.11,
+      "opportunity_score": 38.0,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Comedy",
+        "Drama",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/1/335322l.jpg",
+      "synopsis": "Everyone thought Naoki was a little flamboyant, and he was used to getting teased for it. But when Yada glanced at him, he felt something he never had before! Ten deftly written short episodes explore the pathos, confusion, drama, passion and humor of coming out and finding one’s true self. Forbidden desire, hidden lust, jealousy and acceptance collide in this collection of wonderfully drawn, bittersweet short stories of teenage romance by author Yugi Yamada!\n\n(Source: Juné Manga)"
+    },
+    {
+      "manga_id": 191,
+      "title": "Zipang",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "300+",
+      "total_chapters": 422,
+      "published_year": 2000,
+      "score": 7.6,
+      "weighted_score": 7.42,
+      "total_voters": 815,
+      "members": 3870,
+      "favorites": 62,
+      "loyalty_rate": 1.6,
+      "engagement_rate": 21.06,
+      "opportunity_score": 37.8,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "demographics": [
+        "Seinen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/209661l.jpg",
+      "synopsis": "In the year 200X, a Japanese fleet consisting of 3 vessels leave on a mission to South America. After encountering a storm, the ship JDS Mirai find themselves without their escorts and in 1942, traveling towards the island of Midway to face the American fleet in one of largest battles in naval history. The crew of Mirai must decide whether or not to change the course of history by involving itself in WWII.\n\n(Source: MU)"
+    },
+    {
+      "manga_id": 170,
+      "title": "Mondaiteiki Sakuhinshu",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 23,
+      "published_year": 2000,
+      "score": 7.7,
+      "weighted_score": 7.59,
+      "total_voters": 2126,
+      "members": 6457,
+      "favorites": 120,
+      "loyalty_rate": 1.86,
+      "engagement_rate": 32.93,
+      "opportunity_score": 37.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/11131l.jpg",
+      "synopsis": "Confidential Confessions is a shocking new manga series that deals with many of the hard-hitting issues that teens face today. Using emotionally moving story lines and multi-dimensional characters, each groundbreaking volume tackles such topics as teen prostitution, rape, HIV, stalkers, suicide, and sexual harassment. \n\n(Source: Tokyopop)"
+    },
+    {
+      "manga_id": 230,
+      "title": "Chou ni Naru Hi",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 6,
+      "published_year": 2003,
+      "score": 7.55,
+      "weighted_score": 7.46,
+      "total_voters": 1896,
+      "members": 3926,
+      "favorites": 63,
+      "loyalty_rate": 1.6,
+      "engagement_rate": 48.29,
+      "opportunity_score": 37.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Romance"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/4/21393l.jpg",
+      "synopsis": "The Day I Became a Butterfly is a volume which contains six chapters, each a different story:\n\n1) The Day I Become a Butterfly\n2) You at the end (Hate ni Aru Kimi)\n3) The Lonely War\n4) Blue Cat Tunnel\n5) Tokyo Alien Ulala\n6) Planet Yours\n\n(Source: ActiveAnime)"
+    },
+    {
+      "manga_id": 185,
+      "title": "Shishunki Miman Okotowari Kanketsuhen",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 3,
+      "published_year": 2000,
+      "score": 6.95,
+      "weighted_score": 7.04,
+      "total_voters": 451,
+      "members": 989,
+      "favorites": 0,
+      "loyalty_rate": 0.0,
+      "engagement_rate": 45.6,
+      "opportunity_score": 37.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/4/314673l.jpg",
+      "synopsis": "1. Shishunki Miman Okotowari Ending\nAt long last, Yuu Watase brings us the final chapter of the Shinshunki Miman Okotowari series. Manato returns from America, but he doesn't come with the best news for Asuka. This might be the last time he returns to Japan.\n\n2. Couple\nInaho has fallen in love with Takumi, the lead guitarist of a high school band. With hand-made gifts and her strange personality, she gets Takumi to ask her out. But only with a special biwa (a Japanese lute) can their relationship last.\n\n3. Chikyu no Arukikata\nAyuki just got dumped. On the same day, she hurt her ankle during track practice. Later, Ayuki gets trapped on the wrong train to the coast. On this train, she meets Hiroto, a guy who has quit school in search of himself. Ayuki wonders if she should do the same.  \n\n(Source: MU)"
+    },
+    {
+      "manga_id": 167,
+      "title": "Chronicles of the Cursed Sword",
+      "manga_type": "Manhwa",
+      "status_group": "Finished",
+      "chapter_bucket": "150-300",
+      "total_chapters": 163,
+      "published_year": 1999,
+      "score": 6.95,
+      "weighted_score": 7.02,
+      "total_voters": 735,
+      "members": 2355,
+      "favorites": 51,
+      "loyalty_rate": 2.17,
+      "engagement_rate": 31.21,
+      "opportunity_score": 37.6,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "demographics": [
+        "Shounen"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/2/243134l.jpg",
+      "synopsis": "Rey Yan was an orphan with no home, no skills, and no purpose. But when he comes upon the PaSa sword, a cursed blade made from the bones of the demon king, he suddenly finds himself with the power to be a great hero. The sword's creator is the evil Shiyan, the royal vizier who needs the sword to assist him in releasing his ancestor, the demon king. (Source: Tokyopop)"
+    },
+    {
+      "manga_id": 212,
+      "title": "Me ni wa Sayaka ni Mienedomo",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 6,
+      "published_year": 2003,
+      "score": 7.07,
+      "weighted_score": 7.09,
+      "total_voters": 723,
+      "members": 1414,
+      "favorites": 6,
+      "loyalty_rate": 0.42,
+      "engagement_rate": 51.13,
+      "opportunity_score": 37.5,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Drama"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/5490l.jpg",
+      "synopsis": "Mizuno is shocked when he attends his classmate Takayama Mamoru's funeral, only for Takayama's ghost to follow him home and profess his love. Gloomy and reserved Mizuno is the exact opposite of the chatty and energetic Takayama, yet for some reason, Takayama has enough love for Mizuno that it is preventing him from moving on to the next world. Unwilling to kiss the ghost, Mizuno has to deal with Takayama's antics, but he soon finds himself wishing that Takayama would never disappear.\n\n1. Tsumetai Kuchibiru (Cool Lips)\n2. Recipe\n\n[Written by MAL Rewrite]"
+    },
+    {
+      "manga_id": 181,
+      "title": "Zombieya Reiko",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "50-150",
+      "total_chapters": 58,
+      "published_year": 1998,
+      "score": 6.93,
+      "weighted_score": 7.05,
+      "total_voters": 290,
+      "members": 1849,
+      "favorites": 24,
+      "loyalty_rate": 1.3,
+      "engagement_rate": 15.68,
+      "opportunity_score": 37.0,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Horror"
+      ],
+      "demographics": [
+        "Josei"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/252973l.jpg",
+      "synopsis": "Terror has struck the sleepy little town of Shiraike. A serial killer stalks the streets murdering innocent girls. Twenty-nine grisly murders have been committed, with no clues to catch the killer. That is, until the town receives a strange visitor: a beautiful young woman who can raise the dead. She is Reiko the Zombie Shop, necromancer for hire. For a price, she'll wake your dead, if only to find a clue to their demise, but she's not responsible for what the dead will say or do once they awaken! \n\n(Source: Dark Horse)"
+    },
+    {
+      "manga_id": 202,
+      "title": "9th Sleep",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 3,
+      "published_year": 2004,
+      "score": 6.6,
+      "weighted_score": 6.85,
+      "total_voters": 531,
+      "members": 1093,
+      "favorites": 7,
+      "loyalty_rate": 0.64,
+      "engagement_rate": 48.58,
+      "opportunity_score": 36.9,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Fantasy"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/268329l.jpg",
+      "synopsis": "The planet had died once before… On the day of Despaira, a god appeared in the sky and saved the world. His name was King Shishioh. But now with the throne of the king empty, a vicious battle between two brothers is unfolding. Who will ascend the throne?\n\n(Source: Juné)"
+    },
+    {
+      "manga_id": 192,
+      "title": "Zip-Up Boy",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 4,
+      "published_year": 1998,
+      "score": 5.76,
+      "weighted_score": 6.62,
+      "total_voters": 289,
+      "members": 578,
+      "favorites": 0,
+      "loyalty_rate": 0.0,
+      "engagement_rate": 50.0,
+      "opportunity_score": 36.9,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Drama",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/152301l.jpg",
+      "synopsis": "High-school student Kazuki begins a casual sexual relationship with an older man after meeting in a bar. He becomes addicted to the affection but is perplexed by the indifference of his partner. Meanwhile, Kazuki's mother has decided to remarry Akira, the nicest guy you could imagine... unfortunately his brother Reiji just happens to be Kazuki's cold-hearted playmate. \n\n(Source: DokiDoki)\n\nIncluded one-shot: Inu to Shounen (A Dog and a Boy)"
+    },
+    {
+      "manga_id": 159,
+      "title": "Brave Story: Shinsetsu",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "150-300",
+      "total_chapters": 199,
+      "published_year": 2004,
+      "score": 6.78,
+      "weighted_score": 6.96,
+      "total_voters": 425,
+      "members": 1520,
+      "favorites": 13,
+      "loyalty_rate": 0.86,
+      "engagement_rate": 27.96,
+      "opportunity_score": 36.6,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "demographics": [
+        "Seinen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/4/251324l.jpg",
+      "synopsis": "Wataru Mitani's life was as ordinary as any other until he found the new transfer student to his school battling a giant monster in his neighborhood. In search of clues to this, he finds a door to a world called Vision, a fantasy world where magic exists. When Wataru's life starts to crumble around him, he embarks on a journey beyond the door to change the fate that has befallen his family. \n\n(Source: Tokyopop)"
+    },
+    {
+      "manga_id": 204,
+      "title": "Ai no Kotodama",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 13,
+      "published_year": 2000,
+      "score": 7.03,
+      "weighted_score": 7.06,
+      "total_voters": 736,
+      "members": 1511,
+      "favorites": 4,
+      "loyalty_rate": 0.26,
+      "engagement_rate": 48.71,
+      "opportunity_score": 36.2,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/152302l.jpg",
+      "synopsis": "After graduating from high school, Tachibana and Otani have finally confessed their love for each and are not living together. However, their life as \"newlyweds\" is rudely interrupted when they run into an old, high school classmate, Yuki. Otani has always been suspicious of the close friendship between Yuki and Tachibana; and honestly, his suspicions may not be that far off... Are the feelings between Yuki and Tachibana simply an ordinary crush, or could they be more?\n\n(Source: Juné)"
+    },
+    {
+      "manga_id": 169,
+      "title": "Comic Party",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 49,
+      "published_year": 2001,
+      "score": 7.2,
+      "weighted_score": 7.18,
+      "total_voters": 1240,
+      "members": 2664,
+      "favorites": 34,
+      "loyalty_rate": 1.28,
+      "engagement_rate": 46.55,
+      "opportunity_score": 36.1,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Comedy"
+      ],
+      "demographics": [
+        "Seinen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/339561l.jpg",
+      "synopsis": "The plot centers on Kazuki Sendo, whose passion and talent for painting and drawing propels him into the world of doujinshi (underground comics). Soon, Kazuki's everyday life is consumed by the fanboy life and his girlfriend is beginning to have some serious doubts about him... Sure, his new career as a struggling artist has begun, but at what cost to his friends and family? (Source: Tokyopop)"
+    },
+    {
+      "manga_id": 184,
+      "title": "Shishunki Miman Okotowari",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 18,
+      "published_year": 1990,
+      "score": 6.97,
+      "weighted_score": 7.04,
+      "total_voters": 580,
+      "members": 1440,
+      "favorites": 2,
+      "loyalty_rate": 0.14,
+      "engagement_rate": 40.28,
+      "opportunity_score": 35.9,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/199142l.jpg",
+      "synopsis": "Higuchi Asuka's mother dies shortly after she tells her teenage daughter who her father is. Only knowing the family name \"Sudou,\" Asuka goes in search to find her absent father.\n\nOn her journey, she finds a guy being rather rough with a younger girl. Unable to resist, Asuka steps in by battering the guy with her motorcycle. When she discovers it was a big misunderstanding (Manato was just trying to get his sister Kazusa to go home), she drives them back to their house.\n\nOnce there, Asuka finds out that Manato and Kazusa are the Sudou family she's been looking for, but the father isn't there, not to mention their mother also being dead since long ago. With no other leads, Asuka decides to move in as the big sister until their father shows up. Things get tricky when love builds within the complex family relationship...\n\n(Source: MU)\n\nIncluded one-shot:\nVolume 3: Otome no Jijou"
+    },
+    {
+      "manga_id": 162,
+      "title": "Bus Gamer",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 11,
+      "published_year": 1999,
+      "score": 7.28,
+      "weighted_score": 7.23,
+      "total_voters": 1123,
+      "members": 2581,
+      "favorites": 23,
+      "loyalty_rate": 0.89,
+      "engagement_rate": 43.51,
+      "opportunity_score": 35.8,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/160474l.jpg",
+      "synopsis": "Toki Mishiba, Nobuto Nakajo, and Kazuo Saitou are hired to play the Biz Game, a game much like capture the flag, only with company secrets and insane amounts of money involved. At first they think it's a crazy but fun way to get some money, but as the game goes on, they hear stories about mysterious deaths on the news, and recognize the victims as members of the teams they've beaten in the game. When one of the losers of a game dies right in front of them, they realize what is really at stake—their very lives!\n\n(Source: MU)"
+    },
+    {
+      "manga_id": 157,
+      "title": "Imadoki!",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 26,
+      "published_year": 2000,
+      "score": 7.55,
+      "weighted_score": 7.52,
+      "total_voters": 7214,
+      "members": 13846,
+      "favorites": 230,
+      "loyalty_rate": 1.66,
+      "engagement_rate": 52.1,
+      "opportunity_score": 35.5,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/82696l.jpg",
+      "synopsis": "For Tanpopo Yamazaki, life at the elitist Meio Academy seems way out of her league. The daughters of wealthy families snub her, other students make light of the fact that she actually tested into Meio instead of relying on family connections, and the cute boy she saw tending a dandelion the day before wouldn't even acknowledge her existence. Hoping to make friends and have some fun, Tanpopo starts up a gardening committee, but will this help her survive in a school where superficiality and nepotism reign supreme? \n\n(Source: Viz)"
+    },
+    {
+      "manga_id": 177,
+      "title": "Tsuiteru Kanojo",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 9,
+      "published_year": 2004,
+      "score": 6.96,
+      "weighted_score": 7.03,
+      "total_voters": 693,
+      "members": 1622,
+      "favorites": 5,
+      "loyalty_rate": 0.31,
+      "engagement_rate": 42.73,
+      "opportunity_score": 35.2,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Supernatural",
+        "Ecchi"
+      ],
+      "demographics": [
+        "Shounen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/167457l.jpg",
+      "synopsis": "Have you ever lost anything that was so precious to you, that if it were gone you wouldn't know what to do? For Otokawa Natsuru, that item is a keychain. Hearing from Kazama Miori, a fellow student with renowned psychic powers, that taking something precious can help with relationships, Natsuru takes her keychain on a date with childhood friend Yanagi Eitaro. But somewhere along the date, her precious keychain is lost...\n\n(Source: MU)"
+    },
+    {
+      "manga_id": 190,
+      "title": "Juunikyuu de Tsukamaete",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 20,
+      "published_year": 2001,
+      "score": 7.39,
+      "weighted_score": 7.34,
+      "total_voters": 2359,
+      "members": 4856,
+      "favorites": 68,
+      "loyalty_rate": 1.4,
+      "engagement_rate": 48.58,
+      "opportunity_score": 34.9,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Supernatural"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/2/273992l.jpg",
+      "synopsis": "In recent times, a mysterious private investigator under the name of \"Spica\" has been solving crimes before the police arrive, leaving only a star mark nearby to indicate her involvement. The true identity of this rising star is Lili Hoshizawa, an energetic 13-year-old girl who enjoys solving mysteries, athletic activities, and running her mother's fortune-telling business, \"Fortune Teller Spica.\" Using her knowledge of astrology, Lili reads clients' horoscopes by day and catches criminals by night!\n\nBut Lili soon finds that her carefree, crime-solving adventures will need some more caution when her childhood friend Hiromi Oikawa returns from America and is suspicious of her and Spica. His extensive studies in criminal psychology seems to have helped him in solving mysteries—rivaling Lili's astrology and crime-solving skills. But this zodiac detective has no time to worry about a possible rival, for there are many cases and mysteries out there that she must solve in the name of the star!\n\n[Written by MAL Rewrite]"
+    },
+    {
+      "manga_id": 156,
+      "title": "Sennen no Yuki",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 18,
+      "published_year": 2000,
+      "score": 7.67,
+      "weighted_score": 7.64,
+      "total_voters": 8194,
+      "members": 17582,
+      "favorites": 206,
+      "loyalty_rate": 1.17,
+      "engagement_rate": 46.6,
+      "opportunity_score": 34.8,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/4/1789l.jpg",
+      "synopsis": "Chiyuki Matsuoka's given name literally means \"thousand snow,\" and it embodies her parents' wish for her to witness the first snowfall of the year perennially. This wish is exceedingly optimistic due to Chiyuki's heart condition, which increases the risk of seizures and decreases her life expectancy. The doctor who presided over her birth said she would be lucky to live 15 years.\n\nChiyuki is 17 years old when she meets the unlikely vampire Touya Kanou. He claims to hate blood, and he refuses to find a human partner with whom to share the rest of his life. Touya is 18 now, but if he took blood continually from a partner, then they both might live to be a thousand years old. \n\nChiyuki immediately volunteers to be Touya's partner, but he shoves her away in disgust, inadvertently learning of her poor health when she starts to spasm. Touya treats Chiyuki more kindly after that, but still refuses to drink her blood. She begins to suspect that there is a different reason why he keeps turning her down, but will she live long enough to discover the truth?\n\n[Written by MAL Rewrite]\n\n\nIncluded one-shot:\nVolume 1: Isshunkan no Romance (A Romance of One Moment)"
+    },
+    {
+      "manga_id": 186,
+      "title": "Zoku - Kindan no Koi wo Shiyou",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 4,
+      "published_year": 2001,
+      "score": 7.41,
+      "weighted_score": 7.34,
+      "total_voters": 1697,
+      "members": 3043,
+      "favorites": 16,
+      "loyalty_rate": 0.53,
+      "engagement_rate": 55.77,
+      "opportunity_score": 34.8,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "demographics": [
+        "Josei"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/10852l.jpg",
+      "synopsis": "A manga about werewolves and the continued adventures of Hisako and Yato. This volume falls between the prequel volume, Kindan no Koi wo Shiyou, and the longer main series, Kindan no Koi de Ikou.\n\n(Source: MU)"
+    },
+    {
+      "manga_id": 163,
+      "title": "Kimi ni shika Kikoenai",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 5,
+      "published_year": 2003,
+      "score": 7.27,
+      "weighted_score": 7.23,
+      "total_voters": 1240,
+      "members": 2738,
+      "favorites": 20,
+      "loyalty_rate": 0.73,
+      "engagement_rate": 45.29,
+      "opportunity_score": 34.5,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Drama"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/262341l.jpg",
+      "synopsis": "A volume featuring two short stories. Calling You—A lonely pair of high school students begin to psychically communicate through the “cell phones in their heads.” Their connection grows, and they discover that they’re not only separated by distance, but by time, as well. Kids—a story about high school bullying and abuse.\n\nNote: Kiyohara Hiro also did a manga based on the same story.\n\n(Source: MU)"
+    },
+    {
+      "manga_id": 194,
+      "title": "Mai",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "50-150",
+      "total_chapters": 53,
+      "published_year": 1985,
+      "score": 6.71,
+      "weighted_score": 6.89,
+      "total_voters": 620,
+      "members": 2109,
+      "favorites": 30,
+      "loyalty_rate": 1.42,
+      "engagement_rate": 29.4,
+      "opportunity_score": 34.4,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "demographics": [
+        "Shounen"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/1/279154l.jpg",
+      "synopsis": "Mai is silly, giggly, and flirtatious - just like any other cute fourteen-year-old girl. As far as Mai is concerned, her telekinetic abilities are just good for practical jokes. But when the secret organization known as the Wisdom Alliance tries to exploit her as a weapon to enslave the world, her father puts his life on the line to protect her. And Mai soon learns the hard way that her powers are no joke, but capable of unbelievable, deadly force!\n\n(Source: VIZ Media)"
+    },
+    {
+      "manga_id": 205,
+      "title": "Akutai wa Toiki to Mazariau",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 6,
+      "published_year": 2005,
+      "score": 6.89,
+      "weighted_score": 6.97,
+      "total_voters": 832,
+      "members": 1612,
+      "favorites": 2,
+      "loyalty_rate": 0.12,
+      "engagement_rate": 51.61,
+      "opportunity_score": 34.2,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/5936l.jpg",
+      "synopsis": "“Do not deceive a person. Do not threaten a person. Do not handcuff people. Any illegal activity is forbidden.” This is an excerpt from the deal between Natsume the salarymen in sales and the college kid Touji. It all began with a little stalking, some handcuffs, and an unexpected night in the slammer. Where will this budding love lead? (Source: MangaUpdates)\n\nIncludes the extra: Mutsugoto wa Akutai ni Torikawaru\nTouji's requests are getting more and more. Will Natsume give in to him?"
+    },
+    {
+      "manga_id": 197,
+      "title": "Zettai Unmei Houteishiki",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 4,
+      "published_year": 2004,
+      "score": 7.06,
+      "weighted_score": 7.08,
+      "total_voters": 1044,
+      "members": 1823,
+      "favorites": 3,
+      "loyalty_rate": 0.16,
+      "engagement_rate": 57.27,
+      "opportunity_score": 34.1,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/1345l.jpg",
+      "synopsis": "Tamaki, the son of a Yakuza family, is friends with Tomoyuki who is 12 years older than him. One day, Tomoyuki kisses Tamaki. Tamaki becomes confused and runs away but before he has a chance to figure out his feelings, Tomoyuki goes abroad for 3 years without saying anything or keeping in touch with Tamaki. Now Tomoyuki is back in Japan but he's avoiding Tamaki. Can the two become close again? (Source: B-U)"
+    },
+    {
+      "manga_id": 222,
+      "title": "Le Chevalier D'Eon",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 45,
+      "published_year": 2005,
+      "score": 7.03,
+      "weighted_score": 7.07,
+      "total_voters": 636,
+      "members": 2678,
+      "favorites": 24,
+      "loyalty_rate": 0.9,
+      "engagement_rate": 23.75,
+      "opportunity_score": 33.5,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural"
+      ],
+      "demographics": [
+        "Seinen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/286577l.jpg",
+      "synopsis": "A mysterious cult is sacrificing beautiful young women to a demonic force that has promised them the kingdom of France in return for the blood of their victims. Only one man can save Paris from chaos and terror: the Chevalier d'Eon!\n\n(Source: Del Rey)"
+    },
+    {
+      "manga_id": 221,
+      "title": "Basilisk: Kouga Ninpouchou",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 34,
+      "published_year": 2003,
+      "score": 7.54,
+      "weighted_score": 7.52,
+      "total_voters": 8280,
+      "members": 18977,
+      "favorites": 264,
+      "loyalty_rate": 1.39,
+      "engagement_rate": 43.63,
+      "opportunity_score": 33.3,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Drama",
+        "Romance"
+      ],
+      "demographics": [
+        "Seinen"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/2/177216l.jpg",
+      "synopsis": "The Kouga Manjidani and the Iga Tsubagakure ninja clans have been sworn enemies for centuries, with only the Hanzo Hattori truce maintaining a tenuous peace between the two families. But years later, when former shogun Ieyasu Tokugawa faces a dispute to determine which of his two grandsons shall succeed their father, he decides to settle the matter through a proxy war. Selected to represent the respective candidates, the Kouga and Iga send 10 of their best fighters into a deadly battle, with the winning party deciding the rightful successor. Thus, the truce is revoked and the ruthless bloodshed begins.\n\nBut not all approve the truce's end. Gennosuke of Kouga and Oboro of Iga were to be married in hopes of ensuring lasting peace. However, unlike typical arranged marriages, they were already deeply in love. As preparations for the war ensue, Gennosuke questions his loyalties while Oboro refuses to fight. Fueled by their reawakened feud, will the two clans be consumed by hatred, or have their destinies changed by genuine love?\n\n[Written by MAL Rewrite]"
+    },
+    {
+      "manga_id": 179,
+      "title": "Color",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 5,
+      "published_year": 1999,
+      "score": 7.22,
+      "weighted_score": 7.2,
+      "total_voters": 1862,
+      "members": 3374,
+      "favorites": 19,
+      "loyalty_rate": 0.56,
+      "engagement_rate": 55.19,
+      "opportunity_score": 32.8,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Romance",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/2/30585l.jpg",
+      "synopsis": "When art student Takashiro Tsuda chose to show his painting, Color, in a gallery exhibition, he never dreamed that an uncannily similar painting would hang next to his – with the same title, even. Works of art come from the deepest depths of an artist’s soul, so how can anyone else be expressing themselves so much like Takashiro? Filled with a yearning to find his artistic soulmate, Takashiro goes off to art school in Tokyo and meets classmate Sakae Fujiwara. Soon, Takashiro learns that this is the artist he’s been searching for – the one who created a Color so much like his own – but Sakae is a guy! Can such a profound connection between two people transcend gender and become something more?\n\n(Source: Dokidoki)"
+    },
+    {
+      "manga_id": 199,
+      "title": "Ningyo Series",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 16,
+      "published_year": 1984,
+      "score": 7.4,
+      "weighted_score": 7.36,
+      "total_voters": 3359,
+      "members": 8927,
+      "favorites": 103,
+      "loyalty_rate": 1.15,
+      "engagement_rate": 37.63,
+      "opportunity_score": 32.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Horror",
+        "Romance",
+        "Supernatural"
+      ],
+      "demographics": [
+        "Shounen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/183364l.jpg",
+      "synopsis": "There is a legend that says if someone eats the flesh of a mermaid, they will attain immortality; but this myth contains a darker side, in that the devourer may die or become a monster. \n\nThe youthful Yuta has been wandering Japan in search of mermaids not to become immortal, but to break his curse of eternal life. Over five hundred years ago, he ate a mermaid; now, Yuta is in search of a cure, hoping the mermaids know the secret. When he stumbles upon a hidden village, he quickly learns that it is full of mermaids that live in an underground society centered around the murder and cultivation of young human women to maintain their own youth and immortality. \n\nTheir most recent victim, Mana, is given the flesh of a mermaid to eat in order to fulfill the recipe toward being a perfect candidate to be eaten. Yuta helps her escape, and they find themselves on a journey to live their lives as normal as they can.\n\n[Written by MAL Rewrite]"
+    },
+    {
+      "manga_id": 155,
+      "title": "Brain Powerd",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 26,
+      "published_year": 1997,
+      "score": 6.24,
+      "weighted_score": 6.68,
+      "total_voters": 489,
+      "members": 1307,
+      "favorites": 2,
+      "loyalty_rate": 0.15,
+      "engagement_rate": 37.41,
+      "opportunity_score": 32.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "demographics": [
+        "Shounen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/76769l.jpg",
+      "synopsis": "The discovery of an alien organic vessel submerged in the ocean reveals a plot to unleash planetary destruction... A collective of evil scientists called the Reclaimers works to hasten mankind's extinction. As one of Earth's defenders, Hime Utsumiya fights on a team of mecha called Brain Powered's to combat them. Unfortunately the Reclaimers also have these mecha and mankind's fate hangs in the balance.\n\n(Source: Tokyopop)"
+    },
+    {
+      "manga_id": 203,
+      "title": "Ai no Chikara de Koi wo Suru no da",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 8,
+      "published_year": 2006,
+      "score": 6.71,
+      "weighted_score": 6.86,
+      "total_voters": 809,
+      "members": 1735,
+      "favorites": 1,
+      "loyalty_rate": 0.06,
+      "engagement_rate": 46.63,
+      "opportunity_score": 31.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Drama",
+        "Romance",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/31095l.jpg",
+      "synopsis": "When rich, gorgeous and heartbroken Keiichiro Kuroda’s ex-lover asks for a loan, he makes a bet with the man: he’ll leave 5 million yen in a park with a sign that reads “Please Use Freely,” and if it gets turned into the police, his ex can borrow the money; if someone takes the money, Keiichiro can finally turn away the man who broke his heart.  But when the first person to spot the money ends up being a handsome young man in trouble, can Keiichiro give up on his quest for revenge and fall in love once more?\n\n(Source: Juné Manga)"
+    },
+    {
+      "manga_id": 196,
+      "title": "Zeus",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 3,
+      "published_year": 1997,
+      "score": 6.16,
+      "weighted_score": 6.55,
+      "total_voters": 720,
+      "members": 1328,
+      "favorites": 4,
+      "loyalty_rate": 0.3,
+      "engagement_rate": 54.22,
+      "opportunity_score": 31.5,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Boys Love",
+        "Fantasy"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/23202l.jpg",
+      "synopsis": "Kira Yuuki is a 15 year old boy whose only wish is to be a normal teenager. Despite what he wants, he isn't really human at all -- he's a Lemora Saramanda. There's a strange symbol on his palm, testimony to what his is. Inaba and Yukia are two of the Kira's closest friends. However, because he is a special type of his species, Kira is wanted by others for the power he can bring. The mysterious Rosen Kroitz Secret Society seems to know a great deal about the Saramanda, keeping them as pets and breeding them. One day, Kira is captured by his pursuers, and Inaba and Yukia chase after the car he's trapped in. The accident that follows changes everything for the friends, as does the appearance of Kira's older brother... (Source: Storm in Heaven)"
+    },
+    {
+      "manga_id": 178,
+      "title": "Bokutachi wa Asu ni Mukatte Ikiru no da",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 7,
+      "published_year": 2005,
+      "score": 7.3,
+      "weighted_score": 7.27,
+      "total_voters": 2339,
+      "members": 4254,
+      "favorites": 13,
+      "loyalty_rate": 0.31,
+      "engagement_rate": 54.98,
+      "opportunity_score": 31.4,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Boys Love",
+        "Drama",
+        "Romance",
+        "Erotica"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/1/169822l.jpg",
+      "synopsis": "High school student Tasuku Mizuochi has a secret he knows and a secret he doesn't. Even though he punches, kicks, and otherwise abuses fellow karate team member, Ryouta, on a daily basis, Tasuku has hidden feelings for his childhood friend. When Tasuku's mother died, Ryouta was always there to comfort him, and these emotions grew over time to become something else. Confused and embarrassed by his secret crush, Tasuku takes his frustrations out on Ryouta to keep him from ever knowing the truth. When Tasuku learns that his late mother may have been an \"ageman\" (ah-gay-man)--a woman who brings men good fortune—he starts to believe he's inherited these powers, too. Can having the ability to influence luck give Tasuku and Ryouta a future together? Or will all the people crawling out of the woodwork wanting to use Tasuku's power cause him to run screaming for the hills?!\n\n(Source: DokiDoki)"
+    },
+    {
+      "manga_id": 187,
+      "title": "Kindan no Koi wo Shiyou",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 5,
+      "published_year": 2000,
+      "score": 7.27,
+      "weighted_score": 7.24,
+      "total_voters": 2573,
+      "members": 4941,
+      "favorites": 32,
+      "loyalty_rate": 0.65,
+      "engagement_rate": 52.07,
+      "opportunity_score": 31.0,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "demographics": [
+        "Josei"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/5/17066l.jpg",
+      "synopsis": "Hisako was saved from a drunkard by a wolf. She decides to adopt the beautiful, and entrancing creature, but Hisako's new pet turns into a fine-looking guy! Somehow his entrancing eyes remain in her mind...\n\nOne-Shot: A Request to the Vampire\nRyouko is targeted as an anorexic, or shall we say, unappetizing, girl. But when her want to die overflows when she meets a vampire, he turns her world around.\n\n(Source: MU)"
+    },
+    {
+      "manga_id": 173,
+      "title": "Cowboy Bebop",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 11,
+      "published_year": 1999,
+      "score": 7.16,
+      "weighted_score": 7.16,
+      "total_voters": 7662,
+      "members": 18680,
+      "favorites": 320,
+      "loyalty_rate": 1.71,
+      "engagement_rate": 41.02,
+      "opportunity_score": 30.5,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/5/166652l.jpg",
+      "synopsis": "Spike, Jet, Faye and Ed—cowboys on the new frontier. Together this band of interplanetary bounty hunters takes on the jobs that anyone in their right mind would turn down. \n\n(Source: Tokyopop)"
+    },
+    {
+      "manga_id": 176,
+      "title": "Chocotto Sister",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "50-150",
+      "total_chapters": 71,
+      "published_year": 2003,
+      "score": 7.11,
+      "weighted_score": 7.11,
+      "total_voters": 1697,
+      "members": 3918,
+      "favorites": 15,
+      "loyalty_rate": 0.38,
+      "engagement_rate": 43.31,
+      "opportunity_score": 30.4,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Ecchi"
+      ],
+      "demographics": [
+        "Seinen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/752l.jpg",
+      "synopsis": "Haruma Kawagoe is an only child. A long time ago, at Christmastime, his mother miscarried the child that was to have been his baby sister. That night, young Haruma knelt down and offered up an earnest prayer: \"Please make my mother well again, and please give me a little sister.\" Years have passed, and Haruma has nearly forgotten his prayer. But Santa hasn't.... one Christmas, when Haruma is least expecting it, he gets an unusual present - his sister. (Source:ANN)"
+    },
+    {
+      "manga_id": 165,
+      "title": "Cherry Juice",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 21,
+      "published_year": 2004,
+      "score": 7.21,
+      "weighted_score": 7.2,
+      "total_voters": 5939,
+      "members": 11484,
+      "favorites": 115,
+      "loyalty_rate": 1.0,
+      "engagement_rate": 51.72,
+      "opportunity_score": 30.2,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/164439l.jpg",
+      "synopsis": "In this awkward love-triangle between two step- siblings, -Otome and Minami- and a best friend, Amane, the three are trapped in a web of love. After getting along for five years, Otome and Minami's peaceful relationship takes a turn in the wrong direction when Amane confesses his love to Otome. What will Otome do?\n\n(Source: TokyoPop)"
+    },
+    {
+      "manga_id": 229,
+      "title": "Dragon Head",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "50-150",
+      "total_chapters": 89,
+      "published_year": 1994,
+      "score": 7.18,
+      "weighted_score": 7.18,
+      "total_voters": 10086,
+      "members": 29293,
+      "favorites": 425,
+      "loyalty_rate": 1.45,
+      "engagement_rate": 34.43,
+      "opportunity_score": 28.9,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Drama",
+        "Horror"
+      ],
+      "demographics": [
+        "Seinen"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/1/196300l.jpg",
+      "synopsis": "Three teenagers—Teru Aoki, Nobuo Takahashi, and Ako Seto—discover that they are the lone survivors of a gruesome train accident that proved fatal to their fellow classmates and teachers. In an attempt to make their way out of the dreadful wreckage, they band together to grapple with hunger, loneliness, and the overwhelming sense of loss. However, as something sinister lurks in the shadows, the trio must fight off their worst impulses and the temptation to succumb to madness in these cruel times of despair.\n\n[Written by MAL Rewrite]"
+    },
+    {
+      "manga_id": 182,
+      "title": "Zombie Hunter",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 26,
+      "published_year": 1999,
+      "score": 6.71,
+      "weighted_score": 6.81,
+      "total_voters": 1474,
+      "members": 3528,
+      "favorites": 26,
+      "loyalty_rate": 0.74,
+      "engagement_rate": 41.78,
+      "opportunity_score": 28.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Horror"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/2/12307l.jpg",
+      "synopsis": "Unknown to the world aliens have begun to invade people's bodies. A young race car pilot named Toshio was won by a mysterious organization for a \"test\" for money. That test turned out to be a hellish training to become a Zombie Hunter. However, Toshio decided to return to a normal life but soon face the harsh reality of a Zombie Hunter. Surrounded by shallow figures and aliens Toshio accepts his new life as a Zombie Hunter ...\n\n(Source: MU)"
+    },
+    {
+      "manga_id": 216,
+      "title": "RahXephon",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 16,
+      "published_year": 2001,
+      "score": 6.34,
+      "weighted_score": 6.6,
+      "total_voters": 1014,
+      "members": 2316,
+      "favorites": 16,
+      "loyalty_rate": 0.69,
+      "engagement_rate": 43.78,
+      "opportunity_score": 28.7,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "demographics": [
+        "Seinen"
+      ],
+      "image_url": "https://cdn.myanimelist.net/images/manga/2/229880l.jpg",
+      "synopsis": "A mysterious orb envelops the city of Tokyo. All forms of communication are severed, leaving the inhabitants of the newly dubbed \"Tokyo Jupiter\" ignorant to their fate. Along with the United Nations, a special organization known as TERRA is formed: their mission is to liberate Tokyo from the otherwordly MU -- those responsible for Tokyo's capture. (Source: Viz Media)"
+    },
+    {
+      "manga_id": 175,
+      "title": "Touhou Sangetsusei: Eastern and Little Nature Deity",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 5,
+      "published_year": 2005,
+      "score": 6.97,
+      "weighted_score": 7.0,
+      "total_voters": 2334,
+      "members": 5459,
+      "favorites": 40,
+      "loyalty_rate": 0.73,
+      "engagement_rate": 42.76,
+      "opportunity_score": 28.3,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "demographics": [
+        "Unspecified"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/4/6687l.jpg",
+      "synopsis": "Fairies in the hidden land of Gensokyo are natural pranksters and love to play tricks on humans and youkai alike. This fact is especially apparent for three fairies: Sunny Milk, Luna Child, and Star Sapphire. Having unique abilities that make them more powerful than the average fairy, they do almost anything they can to get a laugh out of their \"victims.\" However, considering that fairies are known as one of the weakest creatures around, their pranks are usually harmless. Even so, the rowdy trio's mischief is more than enough to bring trouble to anyone's day!\n\n[Written by MAL Rewrite]"
+    },
+    {
+      "manga_id": 174,
+      "title": "Shooting Star Bebop: Cowboy Bebop",
+      "manga_type": "Manga",
+      "status_group": "Finished",
+      "chapter_bucket": "<50",
+      "total_chapters": 10,
+      "published_year": 1998,
+      "score": 6.72,
+      "weighted_score": 6.79,
+      "total_voters": 2196,
+      "members": 6220,
+      "favorites": 44,
+      "loyalty_rate": 0.71,
+      "engagement_rate": 35.31,
+      "opportunity_score": 25.6,
+      "licensing_tier": "Mainstream",
+      "recommendation_reason": "Solid catalog title for genre diversification",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "demographics": [
+        "Shoujo"
+      ],
+      "image_url": "https://myanimelist.net/images/manga/3/176770l.jpg",
+      "synopsis": "Kai Lucas hires the Bebop crew to find his mischievous doppelganger, but the bounty goes bust and Spike and Jet once again find themselves broke - and hungry. And to add to their woes, Spike ends up mysteriously on the police's most wanted list, either the butt of a joke or the victim of a severe computer glitch. But what's worse, being targeted by every bounty hunter in the solar system, or taking on a kid-genius, a genius puppy and a genus: fatale, species: femme as part of the crew. Well, if Scorpion or the Dragon Head Family doesn't kill them, the extra mouths to feed certainly will.\n\n(Source: Tokyopop)"
+    }
+  ]
+}
