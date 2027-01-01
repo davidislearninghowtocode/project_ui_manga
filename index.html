@@ -2706,134 +2706,13 @@
     </section>
 
     <!-- SECTION 03: GENRE LOYALTY VS ENGAGEMENT (text left, chart right) -->
-    <section class="spread spread--spined" id="s03" aria-labelledby="h03" data-sec-index="2" data-reveal>
-      <div class="spread-container">
-        <div class="spread-grid">
-          <div class="page-left">
-            <p class="kicker">03 — Loyalty vs. Engagement</p>
-            <h2 class="headline-h2" id="h03" tabindex="-1">
-              <span class="line"><span class="line-inner">Fan loyalty index</span></span>
-              <span class="line"><span class="line-inner">versus reader</span></span>
-              <span class="line"><span class="line-inner">engagement rate.</span></span>
-            </h2>
-            <hr class="rule-strong">
-            <div class="body-cols">
-              <div>
-                <p>MangaFlow separates passive rating participation from passionate fandom across the top eight genres. Hollow circles mark <strong>Fan Loyalty Rate</strong> (<code>favorites / members × 100</code>, plotted at ×10 scale for visual parity), while filled dots anchor <strong>Reader Engagement Rate</strong> (<code>total_voters / members × 100</code>).</p>
-                <p><strong>Award Winning</strong> (2.02 % loyalty / 20.2 index) and <strong>Horror</strong> (1.51 % loyalty / 15.1 index) achieve the strongest superfan conversion despite tighter voting rates (31.3 %–33.0 %).</p>
-              </div>
-              <div>
-                <p>Conversely, <strong>Romance</strong> leads voting engagement at 44.1 % with a lower 1.09 % loyalty conversion—creating the widest spread (+33.2 pp) between casual rating activity and deep collector devotion.</p>
-                <p>Use the sort controls to reorder all eight genres by engagement rate, loyalty-to-engagement spread, or scaled loyalty index—updating both the SVG tracks and the accessible data table.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="page-right">
-            <div class="controls-row">
-              <span class="h3-sub" style="font-size:15px;">Top 8 genres: fan loyalty (×10) vs. reader engagement (%)</span>
-              <div class="seg-group" role="group" aria-label="Sort top genres by">
-                <button type="button" class="seg-btn" data-dumb-sort="y2026" aria-pressed="true">By engagement</button>
-                <button type="button" class="seg-btn" data-dumb-sort="delta" aria-pressed="false">By spread</button>
-                <button type="button" class="seg-btn" data-dumb-sort="y2024" aria-pressed="false">By loyalty</button>
-              </div>
-            </div>
-            <div id="chart03"></div>
-            <div id="cap03"></div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- SECTION 04: SCORE QUALITY TIERS BY DEMOGRAPHIC (SIGNATURE SPREAD) -->
-    <section class="spread spread--spined" id="s04" aria-labelledby="h04" data-sec-index="3" data-reveal>
-      <div class="spread-container">
-        <div class="spread-grid">
-          <div class="page-left spread-04-left">
-            <div class="limits-lead-stat" id="limitsLeadStat">
-              <span class="micro-upper" id="limitsLeadKicker">Score Tier Mix · All Catalog (n = 73)</span>
-              <span class="limits-lead-num num" id="limitsLeadNum">22 %</span>
-              <p class="lede" id="limitsLeadCap" style="max-width:34ch;">achieve a 7.50+ high-rated score across scored titles, while 33 % sit between 7.00–7.49 and 45 % fall below 7.00.</p>
-            </div>
-            <div>
-            <hr class="rule-strong" style="margin-top:0;">
-            <div class="body-cols">
-              <div>
-                <p>Evaluating licensing catalogs solely by average score masks rating dispersion. Filtering by demographic splits scored titles into three actionable bands: High Rated (7.50+), Solid Catalog (7.00–7.49), and Below 7.00.</p>
-                <p>Shounen carries the highest share of elite 7.50+ hits (36 %), followed by Shoujo (30 %), Seinen (25 %), and Josei (25 %), whereas Unspecified titles skew heavily below 7.00 (63 %).</p>
-              </div>
-              <div>
-                <p>To prevent low-vote outliers from distorting these tiers, the Silver and Gold layers compute a Bayesian Weighted Score—<code>(v / (v + 500)) × R + (500 / (v + 500)) × C</code>—anchoring sparse titles toward the global catalog mean <code>C</code>.</p>
-                <p>Use Left and Right arrow keys on the vertical bars or select any demographic filter to compare quality dispersion live.</p>
-              </div>
-            </div>
-            </div>
-          </div>
-
-          <div class="page-right page-headline-first">
-            <p class="kicker">04 — Quality Tiers</p>
-            <h2 class="headline-h2" id="h04" tabindex="-1">
-              <span class="line"><span class="line-inner">Score quality</span></span>
-              <span class="line"><span class="line-inner">dispersion across</span></span>
-              <span class="line"><span class="line-inner">demographics.</span></span>
-            </h2>
-            <hr class="rule-strong">
-            <div class="controls-row">
-              <div class="seg-group" role="group" aria-label="Filter score tier distribution by demographic">
-                <button type="button" class="seg-btn" data-limit-region="All Catalog" aria-pressed="true">All Catalog</button>
-                <button type="button" class="seg-btn" data-limit-region="Shoujo" aria-pressed="false">Shoujo</button>
-                <button type="button" class="seg-btn" data-limit-region="Shounen" aria-pressed="false">Shounen</button>
-                <button type="button" class="seg-btn" data-limit-region="Seinen" aria-pressed="false">Seinen</button>
-                <button type="button" class="seg-btn" data-limit-region="Unspecified" aria-pressed="false">Unspecified</button>
-                <button type="button" class="seg-btn" data-limit-region="Josei" aria-pressed="false">Josei</button>
-              </div>
-            </div>
-            <p class="sr-only" id="limitsLive" aria-live="polite">All Catalog: 22 % high rated (7.50+), 33 % solid (7.00–7.49), 45 % below 7.00.</p>
-            <div id="chart04"></div>
-            <div id="cap04"></div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- SECTION 05: BAYESIAN MODEL & DATA ENGINEERING PIPELINE (text left, chart right) -->
-    <section class="spread spread--spined" id="s05" aria-labelledby="h05" data-sec-index="4" data-reveal>
-      <div class="spread-container">
-        <div class="spread-grid">
-          <div class="page-left">
-            <p class="kicker">05 — Pipeline &amp; Bayesian Model</p>
-            <h2 class="headline-h2" id="h05" tabindex="-1">
-              <span class="line"><span class="line-inner">Bayesian weighting</span></span>
-              <span class="line"><span class="line-inner">and end-to-end</span></span>
-              <span class="line"><span class="line-inner">Gold architecture.</span></span>
-            </h2>
-            <hr class="rule-strong">
-            <div class="body-cols">
-              <div>
-                <p>The scroll-drawn curve models the exact Silver/Gold Bayesian weight <code>v / (v + 500)</code>: at 100 voters, raw score carries only 17 % weight while the global mean prior <code>C</code> holds 83 %. At 500 voters weight reaches equilibrium (50 %), climbing to 95 % by 10,000 voters.</p>
-                <p>Beneath the confidence curve, the interactive 7-stage track documents MangaFlow's local lakehouse and weekly GitHub Actions auto-refresh architecture.</p>
-              </div>
-              <div>
-                <p>Select any stage node—from Jikan API v4 ingestion through Kafka, MinIO S3 Parquet, Airflow, PostgreSQL JSONB, dbt-postgres (8 models, 15/15 tests passed), and Monday 00:00 UTC auto-refresh—to inspect its contract below.</p>
-                <p>Arrow keys step smoothly across every architectural stage; on mobile viewports the track adapts into a single-column tap list.</p>
-              </div>
-            </div>
-
-            <div class="timeline-detail" id="timelineDetail" aria-live="polite"></div>
-          </div>
-
-          <div class="page-right">
-            <h3 class="h3-sub" style="font-size:15px;margin-bottom:var(--s-3);">Bayesian raw-score weight v / (v + 500) &amp; 7-stage backend lineage</h3>
-            <div id="chart05a"></div>
-            <div id="chart05b" class="timeline-axis-wrap"></div>
-            <div id="cap05"></div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- SECTION 06: CONTENT DRIVERS — CHAPTER LENGTH ROI (sticky scrollytelling) -->
-    <section class="spread spread--spined" id="s06" aria-labelledby="h06" data-sec-index="5" data-reveal>
+    <section class="spread spread--spined" id="s06" aria-labelledby="h06" data-sec-index="2" data-reveal>
       <div class="spread-container">
         <div class="spread-grid scrolly-grid-mid">
           <div class="page-left">
@@ -2891,128 +2770,11 @@
     </section>
 
     <!-- SECTION 07: GENRE x DEMOGRAPHIC PENETRATION HEATMAP (FULL-WIDTH SPREAD, NO SPINE) -->
-    <section class="spread" id="s07" aria-labelledby="h07" data-sec-index="6" data-reveal>
-      <div class="spread-container">
-        <div class="spread-grid">
-          <div class="page-full">
-            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--s-6);align-items:end;">
-              <div>
-                <p class="kicker">07 — Genre × Demographic Matrix</p>
-                <h2 class="headline-h2" id="h07" tabindex="-1">
-                  <span class="line"><span class="line-inner">Map genre</span></span>
-                  <span class="line"><span class="line-inner">penetration across</span></span>
-                  <span class="line"><span class="line-inner">target audiences.</span></span>
-                </h2>
-              </div>
-              <div class="body-cols">
-                <div>
-                  <p>This 10×5 matrix measures the percentage of titles within each demographic carrying the top ten high-demand genres. Sort any column to isolate audience staples—such as Action in Seinen (75 %), Romance in Josei (75 %) and Shoujo (55 %), or Sci-Fi in Shounen (45 %).</p>
-                </div>
-                <div>
-                  <p>Drag the threshold slider to spotlight dominant genre-audience pairings and expose white-space gaps (0 % cells) such as Adventure in Seinen or Mystery in Shounen. All cells support keyboard grid navigation and crosshair highlighting.</p>
-                </div>
-              </div>
-            </div>
-
-            <hr class="rule-strong">
-
-            <div class="controls-row">
-              <label class="range-control" for="hmThreshold">
-                <span>Highlight cells at least <strong id="hmThresholdVal" class="num">0</strong> %</span>
-                <input type="range" id="hmThreshold" min="0" max="80" step="5" value="0">
-              </label>
-              <span class="mono-meta num" id="hmLiveCount" aria-live="polite">50 of 50 cells</span>
-            </div>
-
-            <div id="chart07"></div>
-            <div class="hm-ramp" aria-label="Genre penetration colour scale">
-              <span class="micro-upper" style="margin-right:var(--s-1);">Penetration</span>
-              <span class="hm-ramp-item"><span class="hm-ramp-box" style="background:var(--violet-100);"></span>0–9 %</span>
-              <span class="hm-ramp-item"><span class="hm-ramp-box" style="background:var(--violet-200);"></span>10–24 %</span>
-              <span class="hm-ramp-item"><span class="hm-ramp-box" style="background:var(--violet-300);"></span>25–44 %</span>
-              <span class="hm-ramp-item"><span class="hm-ramp-box" style="background:var(--violet-400);"></span>45–64 %</span>
-              <span class="hm-ramp-item"><span class="hm-ramp-box" style="background:var(--violet-500);"></span>65–79 %</span>
-              <span class="hm-ramp-item"><span class="hm-ramp-box" style="background:var(--violet-600);"></span>80+ %</span>
-            </div>
-            <div id="cap07"></div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- SECTION 08: OPPORTUNITY COVERAGE & RATING BANDS (charts left, text right) -->
-    <section class="spread spread--spined" id="s08" aria-labelledby="h08" data-sec-index="7" data-reveal>
-      <div class="spread-container">
-        <div class="spread-grid">
-          <div class="page-left">
-            <div class="controls-row">
-              <h3 class="h3-sub" style="font-size:15px;">Opportunity Score readiness per 100 titles</h3>
-              <div class="seg-group" role="group" aria-label="Filter waffle by chapter length">
-                <button type="button" class="seg-btn" data-waffle-seg="All Catalog" aria-pressed="true">All Catalog</button>
-                <button type="button" class="seg-btn" data-waffle-seg="<50" aria-pressed="false">&lt;50 ch</button>
-                <button type="button" class="seg-btn" data-waffle-seg="50-150" aria-pressed="false">50–150 ch</button>
-                <button type="button" class="seg-btn" data-waffle-seg="150+" aria-pressed="false">150+ ch</button>
-              </div>
-            </div>
-            <div class="waffle-stage">
-              <div id="chart08a"></div>
-              <div class="waffle-stat-box">
-                <div class="waffle-rot-frame" id="waffleRotStat"></div>
-                <p class="fig-text" style="max-width:20ch;">in 100 scored titles reach 40+ on the Opportunity Score index</p>
-              </div>
-            </div>
-            <div id="cap08a"></div>
-
-            <div class="controls-row" style="margin-top:var(--s-6);">
-              <h3 class="h3-sub" style="font-size:15px;">Score band distribution by demographic (diverging)</h3>
-              <div class="seg-group" role="group" aria-label="Sort demographic rating bands">
-                <button type="button" class="seg-btn" data-likert-sort="original" aria-pressed="true">By audience</button>
-                <button type="button" class="seg-btn" data-likert-sort="agree" aria-pressed="false">Sort by 7.25+ share</button>
-              </div>
-            </div>
-            <div id="chart08b"></div>
-            <div id="cap08b"></div>
-          </div>
-
-          <div class="page-right page-headline-first">
-            <p class="kicker">08 — Opportunity &amp; Catalog Depth</p>
-            <h2 class="headline-h2" id="h08" tabindex="-1">
-              <span class="line"><span class="line-inner">Opportunity score</span></span>
-              <span class="line"><span class="line-inner">readiness and</span></span>
-              <span class="line"><span class="line-inner">rating profiles.</span></span>
-            </h2>
-            <hr class="rule-strong">
-            <div class="body-cols">
-              <div>
-                <p>The 10×10 waffle lattice translates the 0–100 <strong>Opportunity Score</strong> distribution across chapter buckets—combining solid fills (40+ High Opportunity), hatched cells (33–39.9 Moderate), and outlined cells (&lt;33 Baseline).</p>
-                <p>Mid-length 50–150 chapter titles show the strongest concentration of 40+ candidates (30 in 100), confirming that complete, medium-run series balance acquisition cost against upside.</p>
-              </div>
-              <div>
-                <p>Below, diverging score-band bars centre each demographic around the 7.00–7.24 catalog median band. Josei (75 % at 7.25+) and Shounen (54 % at 7.25+) tilt sharply rightward, while Unspecified titles cluster below 7.00 (63 %).</p>
-                <p>Every Opportunity Score blends three exact Gold weights—quality confidence, superfan devotion, and under-marketed headroom—summarised below.</p>
-              </div>
-            </div>
-            <div class="evidence-summary-strip" aria-label="Opportunity Score formula weights">
-              <div>
-                <span class="h3-sub num" style="font-size:36px;font-weight:400;display:block;margin-bottom:4px;">50 %</span>
-                <span class="fig-text">normalized Bayesian weighted_score (m = 500 prior)</span>
-              </div>
-              <div>
-                <span class="h3-sub num" style="font-size:36px;font-weight:400;display:block;margin-bottom:4px;">30 %</span>
-                <span class="fig-text">capped fan loyalty_rate (favorites / members)</span>
-              </div>
-              <div>
-                <span class="h3-sub num" style="font-size:36px;font-weight:400;display:block;margin-bottom:4px;">20 %</span>
-                <span class="fig-text">under-marketed upside (1 − percent_rank(members))</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- SECTION 09: LICENSING CANDIDATES SCATTER & OLS REGRESSION (text left, chart right) -->
-    <section class="spread spread--spined" id="s09" aria-labelledby="h09" data-sec-index="8" data-reveal>
+    <section class="spread spread--spined" id="s09" aria-labelledby="h09" data-sec-index="3" data-reveal>
       <div class="spread-container">
         <div class="spread-grid">
           <div class="page-left">
@@ -3079,7 +2841,7 @@
     </section>
 
     <!-- SECTION 10: SUPPLY VS DEMAND QUADRANT INDEX & CSV EXPORT -->
-    <section class="spread spread--spined spread--compact" id="s10" aria-labelledby="h10" data-sec-index="9" data-reveal>
+    <section class="spread spread--spined spread--compact" id="s10" aria-labelledby="h10" data-sec-index="4" data-reveal>
       <div class="spread-container">
         <div class="spread-grid">
           <div class="page-left">
@@ -3148,7 +2910,7 @@
         </div>
         <div class="colophon-col">
           <span class="micro-upper">Silver &amp; Gold Formulas</span>
-          <p>Bayesian weighted_score with m = 500 prior, Fan Loyalty (favorites / members), Reader Engagement (voters / members), Supply vs. Demand Market Quadrants, and 0–100 Opportunity Score (50 % quality, 30 % loyalty, 20 % upside).</p>
+          <p>Bayesian weighted_score with m = 500 prior, Fan Loyalty, Reader Engagement (voters / members), Supply vs. Demand Market Quadrants, and 0–100 Opportunity Score (50 % quality, 30 % loyalty, 20 % upside).</p>
         </div>
         <div class="colophon-col">
           <span class="micro-upper">Weekly Auto-Refresh</span>
@@ -3206,15 +2968,10 @@
     const DATA = {
       sections: [
         { id: 's01', num: '01', short: 'Overview', folioL: '002', folioR: '003' },
-        { id: 's02', num: '02', short: 'Demographics', folioL: '010', folioR: '011' },
-        { id: 's03', num: '03', short: 'Genre Loyalty', folioL: '018', folioR: '019' },
-        { id: 's04', num: '04', short: 'Quality Tiers', folioL: '026', folioR: '027' },
-        { id: 's05', num: '05', short: 'Pipeline', folioL: '034', folioR: '035' },
-        { id: 's06', num: '06', short: 'Content ROI', folioL: '042', folioR: '043' },
-        { id: 's07', num: '07', short: 'Genre Matrix', folioL: '050', folioR: '051' },
-        { id: 's08', num: '08', short: 'Catalog Depth', folioL: '058', folioR: '059' },
-        { id: 's09', num: '09', short: 'Licensing Map', folioL: '066', folioR: '067' },
-        { id: 's10', num: '10', short: 'Genre Index', folioL: '074', folioR: '075' }
+        { id: 's02', num: '02', short: 'Demographics', folioL: '004', folioR: '005' },
+        { id: 's06', num: '03', short: 'Chapter ROI', folioL: '006', folioR: '007' },
+        { id: 's09', num: '04', short: 'Top Candidates', folioL: '008', folioR: '009' },
+        { id: 's10', num: '05', short: 'Genre Matrix', folioL: '010', folioR: '011' }
       ],
       palette: ['var(--violet)', 'var(--vermilion)', 'var(--magenta)', 'var(--ink)', 'var(--neutral-data)'],
 
@@ -3447,7 +3204,7 @@
           date: 'Stage 06',
           short: 'dbt-postgres',
           title: 'dbt-postgres Transformation (8 models · 15/15 tests passed)',
-          summary: 'Computes Silver metrics—Bayesian weighted_score (m = 500), loyalty_rate, engagement_rate, chapter_bucket, status_group—and builds all 5 Gold data marts with 15/15 passing schema & logic tests.',
+          summary: 'Computes Silver metrics—Bayesian weighted_score, loyalty_rate, engagement_rate, chapter_bucket, status_group—and builds all 5 Gold data marts with 15/15 passing schema & logic tests.',
           why: 'Enforces tested business definitions for Market Quadrants and the 0–100 Opportunity Score before data reaches analysts.'
         },
         {
@@ -4097,7 +3854,7 @@
         date: 'Giai đoạn 06',
         short: 'dbt-postgres',
         title: 'Biến đổi dữ liệu dbt-postgres (8 mô hình · 15/15 kiểm thử đạt)',
-        summary: 'Tính toán các chỉ số tầng Silver—điểm trọng số Bayesian (m = 500), loyalty_rate, engagement_rate, chapter_bucket, status_group—và xây dựng đủ 5 Gold data mart với 15/15 kiểm thử lược đồ & logic đạt chuẩn.',
+        summary: 'Tính toán các chỉ số tầng Silver—điểm trọng số Bayesian, loyalty_rate, engagement_rate, chapter_bucket, status_group—và xây dựng đủ 5 Gold data mart với 15/15 kiểm thử lược đồ & logic đạt chuẩn.',
         why: 'Chuẩn hóa định nghĩa nghiệp vụ đã kiểm chứng cho Ma trận Cung–Cầu và Điểm Cơ hội 0–100 trước khi đến tay nhà phân tích.'
       },
       {
@@ -4197,7 +3954,7 @@
       setElText(document.querySelector('#s03 .kicker'), '03 — Trung thành & Tương tác', lang);
       setLines('h03', ['Chỉ số trung thành', 'người hâm mộ so với', 'tỷ lệ tương tác đọc.'], lang);
       const s03P = document.querySelectorAll('#s03 .body-cols p');
-      setElHtml(s03P[0], 'MangaFlow tách biệt hoạt động chấm điểm thụ động khỏi cộng đồng người hâm mộ trung thành ở 8 thể loại dẫn đầu. Vòng tròn rỗng biểu thị <strong>Tỷ lệ Trung thành</strong> (<code>favorites / members × 100</code>, nhân hệ số ×10 để dễ đối chiếu), còn chấm đặc neo <strong>Tỷ lệ Tương tác Độc giả</strong> (<code>total_voters / members × 100</code>).', lang);
+      setElHtml, còn chấm đặc neo <strong>Tỷ lệ Tương tác Độc giả</strong>.', lang);
       setElHtml(s03P[1], '<strong>Award Winning</strong> (2,02 % trung thành / chỉ số 20,2) và <strong>Horror</strong> (1,51 % trung thành / chỉ số 15,1) đạt mức chuyển đổi fan cứng cao nhất dù tỷ lệ chấm điểm gọn hơn (31,3 %–33,0 %).', lang);
       setElHtml(s03P[2], 'Ngược lại, <strong>Romance</strong> dẫn đầu tỷ lệ tương tác chấm điểm ở mức 44,1 % nhưng độ trung thành chỉ đạt 1,09 %—tạo ra khoảng cách rộng nhất (+33,2 điểm) giữa độc giả phổ thông và người sưu tầm trung thành.', lang);
       setElHtml(s03P[3], 'Dùng bộ nút sắp xếp để đổi thứ tự 8 thể loại theo tỷ lệ tương tác, độ chênh lệch hoặc chỉ số trung thành—cập nhật đồng thời cả biểu đồ SVG lẫn bảng dữ liệu hỗ trợ đọc màn hình.', lang);
@@ -4214,7 +3971,7 @@
       const s04P = document.querySelectorAll('#s04 .body-cols p');
       setElHtml(s04P[0], 'Đánh giá danh mục bản quyền chỉ qua điểm trung bình dễ che khuất độ phân tán chất lượng. Bộ lọc nhân khẩu học tách các đầu truyện có điểm thành ba nhóm hành động: Đánh giá cao (7.50+), Ổn định (7.00–7.49) và Dưới 7.00.', lang);
       setElHtml(s04P[1], 'Shounen sở hữu tỷ lệ tác phẩm xuất sắc 7.50+ cao nhất (36 %), tiếp theo là Shoujo (30 %), Seinen (25 %) và Josei (25 %), trong khi nhóm Chưa phân loại nghiêng mạnh về dưới 7.00 (63 %).', lang);
-      setElHtml(s04P[2], 'Để tránh các tựa truyện ít lượt chấm làm méo phân tầng, tầng Silver và Gold tính Điểm Trọng số Bayesian—<code>(v / (v + 500)) × R + (500 / (v + 500)) × C</code>—kéo các truyện ít phiếu về gần mức trung bình toàn danh mục <code>C</code>.', lang);
+      setElHtml) × R + (500 / (v + 500)) × C</code>—kéo các truyện ít phiếu về gần mức trung bình toàn danh mục <code>C</code>.', lang);
       setElHtml(s04P[3], 'Dùng phím mũi tên Trái/Phải trên các cột đứng hoặc chọn bất kỳ nhóm nhân khẩu học nào để so sánh trực tiếp độ phân tán chất lượng.', lang);
       setAttrLang(document.querySelector('#s04 .seg-group'), 'aria-label', 'Lọc phân bổ tầng điểm số theo nhân khẩu học', lang);
       document.querySelectorAll('[data-limit-region]').forEach(btn => {
@@ -4224,9 +3981,9 @@
 
       // Section 05
       setElText(document.querySelector('#s05 .kicker'), '05 — Đường ống & Mô hình Bayesian', lang);
-      setLines('h05', ['Trọng số Bayesian', 'và kiến trúc tầng Gold', 'xuyên suốt đầu cuối.'], lang);
+      setLines;
       const s05P = document.querySelectorAll('#s05 .body-cols p');
-      setElHtml(s05P[0], 'Đường cong vẽ theo cuộn trang mô phỏng chính xác trọng số Bayesian tầng Silver/Gold <code>v / (v + 500)</code>: tại 100 lượt chấm, điểm gốc chỉ mang 17 % trọng số trong khi trung bình nền <code>C</code> giữ 83 %. Tại 500 lượt chấm, hai phía cân bằng 50 % và đạt 95 % ở mốc 10.000 lượt chấm.', lang);
+      setElHtml</code>: tại 100 lượt chấm, điểm gốc chỉ mang 17 % trọng số trong khi trung bình nền <code>C</code> giữ 83 %. Tại 500 lượt chấm, hai phía cân bằng 50 % và đạt 95 % ở mốc 10.000 lượt chấm.', lang);
       setElHtml(s05P[1], 'Ngay dưới đường cong tin cậy, trục tương tác 7 giai đoạn ghi lại kiến trúc lakehouse cục bộ và quy trình tự động cập nhật hằng tuần trên GitHub Actions của MangaFlow.', lang);
       setElHtml(s05P[2], 'Chọn bất kỳ nút giai đoạn nào—từ thu thập Jikan API v4 qua Kafka, MinIO S3 Parquet, Airflow, PostgreSQL JSONB, dbt-postgres (8 mô hình, 15/15 kiểm thử đạt) đến tự động làm mới 00:00 UTC Thứ Hai—để xem chi tiết hợp đồng dữ liệu bên dưới.', lang);
       setElHtml(s05P[3], 'Các phím mũi tên giúp duyệt mượt từng mắt xích kiến trúc; trên màn hình di động, trục giai đoạn tự chuyển thành danh sách chạm một cột.', lang);
@@ -4311,9 +4068,9 @@
       setElHtml(s08P[3], 'Mỗi Điểm Cơ hội kết hợp chính xác ba trọng số tầng Gold—độ tin cậy chất lượng, mức độ fan trung thành và dư địa chưa được khai thác—được tóm tắt ngay dưới đây.', lang);
       setAttrLang(document.querySelector('#s08 .evidence-summary-strip'), 'aria-label', 'Trọng số công thức Điểm Cơ hội', lang);
       const stripCaps = document.querySelectorAll('#s08 .evidence-summary-strip .fig-text');
-      setElText(stripCaps[0], 'điểm trọng số Bayesian chuẩn hóa (m = 500)', lang);
-      setElText(stripCaps[1], 'tỷ lệ trung thành giới hạn trần (favorites / members)', lang);
-      setElText(stripCaps[2], 'dư địa chưa khai thác (1 − percent_rank(members))', lang);
+      setElText', lang);
+      setElText', lang);
+      setElText)', lang);
 
       // Section 09
       setElText(document.querySelector('#s09 .kicker'), '09 — Bản đồ Cơ hội Bản quyền', lang);
@@ -4327,7 +4084,7 @@
       }
       setElText(s09P[1], 'Hình dạng điểm đánh dấu riêng biệt phân tách 5 thể loại chính—Award Winning, Horror, Supernatural, Romance và Adventure—mà không chỉ dựa vào màu sắc.', lang);
       setElHtml(s09P[2], 'Bật/tắt thể loại hoặc kéo thanh Điểm Cơ hội tối thiểu để lọc riêng các Ngọc Ẩn thuyết phục nhất (như <em>Kidou Senshi Gundam: The Origin</em> đạt 52,8 và <em>School Rumble</em> đạt 47,8) trong khi hệ số góc OLS và R² tính lại tức thì.', lang);
-      setElText(s09P[3], 'Các đầu truyện nằm phía trên đường hồi quy kết hợp chất lượng Bayesian vượt trội với mức bão hòa thị trường thấp; người dùng bàn phím có thể di chuyển giữa các điểm bằng phím mũi tên.', lang);
+      setElText;
       const s09Micros = document.querySelectorAll('#s09 .page-left .micro-upper');
       setElText(s09Micros[0], 'Hệ số góc OLS', lang);
       setElText(s09Micros[1], 'Độ phù hợp', lang);
@@ -4350,7 +4107,7 @@
       setLines('h10', ['Cung so với cầu', 'trên toàn bộ', '16 thể loại manga.'], lang);
       const s10P = document.querySelectorAll('#s10 .body-cols p');
       setElHtml(s10P[0], 'Trang cuối phân loại từng thể loại trong <code>genre_market</code> vào bốn góc phần tư Cung–Cầu theo trung vị thành viên bình quân và trung vị số đầu truyện: <strong>Đại dương xanh</strong> (cầu cao, cung thấp), <strong>Dẫn đầu bão hòa</strong> (cầu cao, cung cao), <strong>Ngọc ngách</strong> (cầu thấp, cung thấp) và <strong>Ưu tiên thấp</strong>.', lang);
-      setElText(s10P[1], 'Tìm nhanh theo tên thể loại, lọc trực tiếp theo góc phần tư, nhấp tiêu đề cột bất kỳ để xếp hạng theo tương tác, điểm gốc, độ trung thành hoặc chênh lệch Bayesian so với 7.0, và tải xuống tệp CSV cho lát cắt đang lọc.', lang);
+      setElText;
       setElText(document.querySelector('#s10 .page-full .h3-sub'), 'Chỉ mục Cung – Cầu Thị trường Thể loại', lang);
       setElText(document.querySelector('label[for="marketSearch"]'), 'Tìm kiếm thể loại', lang);
       const searchEl = document.getElementById('marketSearch');
@@ -4371,7 +4128,7 @@
       setElText(colMicros[3], 'Tự động Cập nhật Hằng tuần', lang);
       const colPs = document.querySelectorAll('footer.colophon .colophon-col p');
       setElText(colPs[0], 'Jikan API v4 (/v4/manga) → Apache Kafka (raw_manga) → MinIO S3 (Bronze Parquet, Snappy) → Apache Airflow (DAG lũy đẳng: raw/ → processed/) → PostgreSQL JSONB → dbt-postgres (8 mô hình, 15/15 kiểm thử đạt).', lang);
-      setElText(colPs[1], 'Điểm trọng số Bayesian với tham số m = 500, Độ trung thành Fan (favorites / members), Tỷ lệ Tương tác (voters / members), Ma trận Cung–Cầu và Điểm Cơ hội 0–100 (50 % chất lượng, 30 % trung thành, 20 % dư địa).', lang);
+      setElText, Tỷ lệ Tương tác (voters / members), Ma trận Cung–Cầu và Điểm Cơ hội 0–100 (50 % chất lượng, 30 % trung thành, 20 % dư địa).', lang);
       setElText(colPs[2], 'GitHub Actions (.github/workflows/update_data.yml) chạy scripts/refresh_data.py mỗi Thứ Hai lúc 00:00 UTC để xuất data/mangaflow_gold.json và làm mới các khóa const DATA trong index.html.', lang);
       setElText(document.querySelector('footer.colophon .back-top'), 'Về đầu trang ↑', lang);
 
@@ -5266,7 +5023,7 @@
     }
 
     /* §4.3 Dumbbell Chart (Fan Loyalty x10 vs Reader Engagement %) */
-    function renderDumbbell() {
+    function null {
       const host = document.getElementById('chart03');
       let sortBy = 'y2026';
       let revealed = REDUCED_MOTION;
@@ -5286,8 +5043,7 @@
           'Top 8 genres: fan loyalty (x10) versus reader engagement rate',
           'Top 8 thể loại: chỉ số trung thành (x10) so với tỷ lệ tương tác độc giả'
         );
-        descEl.textContent = t(
-          'Animated dumbbell chart comparing scaled fan loyalty rate (favorites / members x 1000) against reader engagement rate (total voters / members %) across the top eight manga genres.',
+        descEl.textContent = t against reader engagement rate (total voters / members %) across the top eight manga genres.',
           'Biểu đồ tạ so sánh tỷ lệ trung thành người hâm mộ (nhân ×10) với tỷ lệ tương tác độc giả (%) trên 8 thể loại manga dẫn đầu.'
         );
       }
@@ -5664,7 +5420,7 @@
       };
     }
 
-    function initRiskLimits() {
+    function null {
       const host = document.getElementById('chart04');
       const live = document.getElementById('limitsLive');
       let region = 'All Catalog';
@@ -5767,7 +5523,7 @@
     }
 
     /* §4.5 Bayesian Confidence Curve + 7-Stage Pipeline Timeline */
-    function renderRegulation() {
+    function null {
       const lineHost = document.getElementById('chart05a');
       const tlHost = document.getElementById('chart05b');
       const detailBox = document.getElementById('timelineDetail');
@@ -5792,14 +5548,10 @@
       lineSvg.appendChild(descEl);
 
       function syncSvgMeta() {
-        titleEl.textContent = t(
-          'Bayesian raw-score weight curve v / (v + 500)',
+        titleEl.textContent = t',
           'Đường cong trọng số điểm gốc Bayesian v / (v + 500)'
         );
-        descEl.textContent = t(
-          'Scroll-drawn curve showing how Bayesian weighting assigns 17% weight to raw score at 100 voters, 50% at 500 voters, and 95% at 10,000 voters.',
-          'Đường cong vẽ theo cuộn trang thể hiện trọng số Bayesian phân bổ 17% cho điểm gốc ở 100 lượt chấm, 50% ở 500 lượt và 95% ở 10.000 lượt.'
-        );
+        descEl.textContent = t;
       }
       syncSvgMeta();
 
@@ -5923,9 +5675,9 @@
             style: 'cursor:pointer;transition:opacity 180ms var(--ease-out);'
           });
           const info = {
-            cat: t(`Bayesian weight · v = ${fmt(p.d.voters)} voters`, `Trọng số Bayesian · v = ${fmt(p.d.voters)} lượt chấm`),
+            cat: t} voters`, `Trọng số Bayesian · v = ${fmt(p.d.voters)} lượt chấm`),
             val: t(`${p.d.value} % raw score`, `${p.d.value} % điểm gốc`),
-            sub: t(`${100 - p.d.value} % global mean prior C (m = 500)`, `${100 - p.d.value} % trung bình nền C (m = 500)`)
+            sub: t`, `${100 - p.d.value} % trung bình nền C`)
           };
           sq.addEventListener('pointerenter', (e) => tooltipController.show(sq, info, e));
           sq.addEventListener('pointermove', (e) => tooltipController.show(sq, info, e));
@@ -6084,8 +5836,7 @@
 
       const capApi = renderFigureCaption('cap05', {
         fig: 'FIG. 05',
-        getCaption: () => t(
-          'Scroll-drawn Bayesian weight curve v / (v + 500) paired with MangaFlow’s 7-stage ingestion, dbt transformation, and weekly refresh lineage.',
+        getCaption: () => t paired with MangaFlow’s 7-stage ingestion, dbt transformation, and weekly refresh lineage.',
           'Đường cong trọng số Bayesian v / (v + 500) kết hợp chuỗi 7 giai đoạn thu thập, biến đổi dbt và tự động cập nhật hằng tuần của MangaFlow.'
         ),
         getCols: () => [
@@ -6476,7 +6227,7 @@
     }
 
     /* §4.7 Genre x Demographic Penetration Heatmap */
-    function renderHeatmap() {
+    function null {
       const host = document.getElementById('chart07');
       const slider = document.getElementById('hmThreshold');
       const liveCount = document.getElementById('hmLiveCount');
@@ -6665,7 +6416,7 @@
     }
 
     /* §4.8A Opportunity Score Waffle + Rotated Stat */
-    function renderWaffle() {
+    function null {
       const host = document.getElementById('chart08a');
       const statHost = document.getElementById('waffleRotStat');
       let segment = 'All Catalog';
@@ -6869,7 +6620,7 @@
     }
 
     /* §4.8B Diverging Score Band Bars by Demographic */
-    function renderLikert() {
+    function null {
       const host = document.getElementById('chart08b');
       let sortMode = 'original';
       let revealed = REDUCED_MOTION;
@@ -7133,10 +6884,7 @@
       svgEl.appendChild(descEl);
 
       function syncSvgMeta() {
-        titleEl.textContent = t(
-          'Bayesian weighted score vs opportunity score scatter plot',
-          'Biểu đồ phân tán điểm trọng số Bayesian so với điểm cơ hội'
-        );
+        titleEl.textContent = t;
         descEl.textContent = t(
           'Interactive scatter plot of top 30 licensing candidates across 5 primary genres with live OLS linear regression.',
           'Biểu đồ phân tán tương tác của Top 30 ứng viên bản quyền thuộc 5 thể loại chính kèm đường hồi quy tuyến tính OLS trực tiếp.'
@@ -7162,8 +6910,7 @@
 
       const capApi = renderFigureCaption('cap09', {
         fig: 'FIG. 09',
-        getCaption: () => t(
-          'Top 30 licensing_candidates plotting Bayesian weighted_score (bps / 20) against Opportunity Score (0–100) with live OLS trend.',
+        getCaption: () => t against Opportunity Score (0–100) with live OLS trend.',
           'Top 30 ứng viên licensing_candidates đối chiếu điểm trọng số Bayesian (bps / 20) với Điểm Cơ hội (0–100) kèm đường xu hướng OLS.'
         ),
         getCols: () => [
@@ -7267,7 +7014,7 @@
             x, y: h - 22, 'text-anchor': 'middle', class: 'svg-micro', text: String(tick)
           }));
         }
-        gridG.appendChild(svg('text', { x: padL, y: 12, class: 'svg-micro', text: t('Bayesian weighted score', 'Điểm trọng số Bayesian') }));
+        gridG.appendChild }));
         gridG.appendChild(svg('text', { x: w - padR, y: h - 4, 'text-anchor': 'end', class: 'svg-micro', text: t('Opportunity score (0–100) →', 'Điểm cơ hội (0–100) →') }));
 
         const visibleDeals = deals.filter(isVisible);
@@ -7430,8 +7177,7 @@
             genres: [d.sector],
             demographics: [],
             chapter_bucket: '',
-            recommendation_reason: t(
-              `Primary genre: ${d.sector} · Bayesian weighted score ${fmt(d.bps / 20, 2)}.`,
+            recommendation_reason: t}.`,
               `Thể loại chính: ${d.sector} · Điểm trọng số Bayesian ${fmt(d.bps / 20, 2)}.`
             ),
             image_url: ''
@@ -8241,7 +7987,7 @@
             const lo = Math.max(0, 100 - hi - mid);
             DATA.riskLimits.regions[demo] = { n: subset.length, values: [hi, mid, lo] };
           });
-          apis.limitsApi.refresh();
+          apis.limitsApi && limitsApi.refresh();
 
           // 2. Refresh §06 Chapter Buckets x Demographic ROI
           const bucketOrder = ['<50', '50-150', '150-300', '300+', 'Unknown'];
@@ -8302,7 +8048,7 @@
               vals.push(allPct);
               return { sector: gName, vals };
             });
-            apis.heatmapApi.refresh();
+            apis.heatmapApi && heatmapApi.refresh();
           }
 
           // 4. Refresh §08A Opportunity Score Waffle
@@ -8319,7 +8065,7 @@
             const lo = Math.max(0, 100 - hi - mid);
             DATA.waffle[key] = { verified: hi, estimated: mid, none: lo };
           });
-          apis.waffleApi.refresh();
+          apis.waffleApi && waffleApi.refresh();
 
           // 5. Refresh §08B Diverging Score Bands by Demographic
           const likertOrder = ['Shounen', 'Shoujo', 'Seinen', 'Josei', 'Unspecified'];
@@ -8336,7 +8082,7 @@
             const b4 = Math.max(0, 100 - b0 - b1 - b2 - b3);
             return { id: idx + 1, text: `${dm} (n = ${sub.length})`, vals: [b0, b1, b2, b3, b4] };
           });
-          apis.likertApi.refresh();
+          apis.likertApi && likertApi.refresh();
 
           // 6. Enrich §09 Scatter Tooltips & Render Top 6 Ranked Licensing Candidates Grid
           apis.scatterApi.enrichCandidates(candidates);
@@ -8386,13 +8132,13 @@
     const matrixApi = renderMatrix();
     const stackApi = renderStackBar();
     const sampleTableApi = renderSampleTable((reg) => matrixApi.highlightRegion(reg));
-    const dumbbellApi = renderDumbbell();
-    const limitsApi = initRiskLimits();
-    const regApi = renderRegulation();
+    const dumbbellApi = null;
+    const limitsApi = null;
+    const regApi = null;
     const columnsApi = renderColumns();
-    const heatmapApi = renderHeatmap();
-    const waffleApi = renderWaffle();
-    const likertApi = renderLikert();
+    const heatmapApi = null;
+    const waffleApi = null;
+    const likertApi = null;
     const scatterApi = renderScatter();
     renderCandidatesGrid([]);
     const outlookApi = initOutlookBars();
@@ -8407,13 +8153,13 @@
       matrixApi.refreshLang();
       stackApi.refreshLang();
       sampleTableApi.refreshLang();
-      dumbbellApi.refreshLang();
-      limitsApi.refreshLang();
-      regApi.refreshLang();
+      dumbbellApi && dumbbellApi.refreshLang();
+      limitsApi && limitsApi.refreshLang();
+      regApi && regApi.refreshLang();
       columnsApi.refreshLang();
-      heatmapApi.refreshLang();
-      waffleApi.refreshLang();
-      likertApi.refreshLang();
+      heatmapApi && heatmapApi.refreshLang();
+      waffleApi && waffleApi.refreshLang();
+      likertApi && likertApi.refreshLang();
       scatterApi.refreshLang();
       renderCandidatesGrid();
       outlookApi.refreshLang();
@@ -8427,10 +8173,10 @@
     initReveal({
       s01: () => matrixApi.reveal(),
       s02: () => stackApi.reveal(),
-      s03: () => dumbbellApi.reveal(),
-      s04: () => limitsApi.reveal(),
+      s03: () => dumbbellApi && dumbbellApi.reveal(),
+      s04: () => limitsApi && limitsApi.reveal(),
       s06: () => columnsApi.reveal(),
-      s08: () => likertApi.reveal(),
+      s08: () => likertApi && likertApi.reveal(),
       s10: () => outlookApi.reveal()
     });
 
